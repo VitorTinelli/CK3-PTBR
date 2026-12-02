@@ -1,4 +1,4 @@
-# CK3 PT-BR 1.20+ (By god alone)
+# CK3 PT-BR 1.21+ (Seda e Prata)
 
 Tradução de **Crusader Kings III para português brasileiro**, com textos de interface, menus, eventos e outros conteúdos do jogo.
 
@@ -6,7 +6,7 @@ O mod utiliza o idioma **Español** como base. Para exibir a tradução, selecio
 
 ## Compatibilidade
 
-Preparado para **Crusader Kings III 1.20.x**. Atualizações do jogo podem adicionar textos ou exigir ajustes na tradução.
+Preparado para **Crusader Kings III 1.21.x (Florin)**, com a localização de **Seda e Prata (Silk & Silver)** e dos sistemas associados de comércio e repúblicas. Atualizações do jogo podem adicionar textos ou exigir ajustes na tradução.
 
 A tradução está em revisão contínua. Parte do conteúdo foi traduzida com assistência de IA e pode conter erros de contexto, concordância ou termos ainda em outro idioma. Sugestões e correções são bem-vindas.
 
@@ -43,7 +43,7 @@ Para gerar e instalar uma edição separada para testes:
 python3 tools/build_test.py
 ```
 
-Ela aparece no launcher como `[TESTE LOCAL] CK3 PT-BR 1.20+ (By god alone)` e usa a pasta `ck3_ptbr_teste`.
+Ela aparece no launcher como `[TESTE LOCAL] CK3 PT-BR 1.21+ (Seda e Prata)` e usa a pasta `ck3_ptbr_teste`.
 
 Para gerar e instalar a edição com o nome oficial, pronta para envio manual pelo launcher à Steam:
 
@@ -51,7 +51,10 @@ Para gerar e instalar a edição com o nome oficial, pronta para envio manual pe
 python3 tools/build_steam.py
 ```
 
-Os pacotes e pastas de publicação ficam em `dist/teste/` e `dist/steam/`. Ambos aceitam `--no-install` para somente gerar os arquivos ou `--user-dir "CAMINHO/Paradox Interactive/Crusader Kings III"` para escolher a pasta de dados. A edição oficial preserva o `remote_file_id` de uma instalação oficial anterior gerenciada pelo instalador; a edição de teste não herda esse identificador. Ative apenas uma edição da tradução por vez.
+Os pacotes e pastas de publicação ficam em `dist/teste/` e `dist/steam/`. Ambos aceitam `--no-install` para somente gerar os arquivos ou `--user-dir "CAMINHO/Paradox Interactive/Crusader Kings III"` para escolher a pasta de dados. Ative apenas uma edição da tradução por vez.
+
+- **Steam Workshop** — item [3818924334](https://steamcommunity.com/sharedfiles/filedetails/?id=3818924334). O instalador da edição oficial grava esse ID como `remote_file_id` no descritor local.
+- **Paradox Mods** — item [163116](https://mods.paradoxplaza.com/mods/163116/Any). Selecione esse item existente ao enviar uma atualização pelo Paradox Mods.
 
 O comando antigo `tools/build.py` continua gerando `dist/ck3-ptbr-completo.zip`. As verificações também são executadas pelo GitHub Actions nas propostas de alteração.
 

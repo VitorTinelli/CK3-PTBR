@@ -22,7 +22,7 @@ def main(test=False):
     source = ROOT / 'mod'
     descriptor = (source / 'descriptor.mod').read_text(encoding='utf-8')
     if test:
-        descriptor = re.sub(r'^name=.*$', 'name="[TESTE LOCAL] CK3 PT-BR 1.20+ (By god alone)"', descriptor, flags=re.M)
+        descriptor = re.sub(r'^name="', 'name="[TESTE LOCAL] ', descriptor, flags=re.M)
     output.mkdir(parents=True, exist_ok=True)
     package = output / ident
     if package.exists():
