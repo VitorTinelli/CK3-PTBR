@@ -220,3 +220,5 @@
  murder_feast_great_murderer_modifier_desc:0 "$murder_feast_murderer_modifier_desc$"
  murder_feast_murderer_modifier:0 "Anfitrião Traidor"
  murder_feast_murderer_modifier_desc:0 "Este personagem falhou em proteger $honorary_guest$ em seu banquete."
+ feast.2001.desc_merchant:0 "Os convidados se reúnem no corredor, comerciantes de [ROOT.Char.GetCapitalLocation.GetBaronyNameExplicitly] Muitos acordos foram feitos por uma bela xícara de vinho e vinho. [ROOT.Char.Custom('RegionalDrink')] Quem sabe que oportunidades esperam? $feast.2001.desc_outro$"
+ feast.7101.outro_merchant:0 "\n\nEm breve, minha hospitalidade será a conversa de comerciantes e nobres em todo o reino."

@@ -525,3 +525,6 @@
  truce_on_recipient_tt:0 "Você tem uma [truce|E] com este [ruler|E]"
  unlock_leave_confederation_interaction_tt:0 "Pode usar a [decision|E] #high $leave_confederation_decision$#!"
  vassal_modify_contract_cooldown_desc:0 "O [vassal_contract|E] só pode ser alterado uma vez a cada [EmptyScope.ScriptValue('vassal_modify_contract_cooldown_value')|V0] anos - Pode ser alterado novamente após [GetCurrentDateWithDiff( GetVarTimeRemaining( recipient.MakeScope, 'vassal_modify_contract_cooldown') )|V]"
+ unlock_leave_confederation_decision_tt:0 "Pode usar o #high $leave_confederation_decision$#! [decision|E]"
+ msg_left_confederation:0 "Confederado Perdido: [left_confederation.GetShortUINameNoTooltip]"
+ msg_left_confederation_desc:0 "[left_confederation.GetUIName|U] [CharHaveHas( left_confederation )] deixou o [confederation.GetName]"

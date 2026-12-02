@@ -1463,3 +1463,7 @@
  west_african_unreformed_faith_doctrine_name:0 "$unreformed_faith_doctrine_name$"
  witchcraft_illegal_name:0 "Doutrina Criminal da Bruxaria"
  witchcraft_shunned_name:0 "Doutrina da Bruxaria Desprezada"
+ doctrine_parameter_clerical_function_temple_district_popular_opinion_penalty:0 "[GetDistrictType('temple_district').GetName] [districts|E]: @popular_opinion_icon![popular_opinion|E]: #N -2#!"
+ doctrine_parameter_clerical_function_temple_district_books_control:0 "O [GetDistrictType('temple_district').GetName] ganha um [building_need|E] para [GetTradeGoodType('trade_good_books_paper').GetNameWithIcon], concedendo @control_icon! [control_baseline|E] quando se encontra"
+ doctrine_parameter_clerical_function_temple_district_comfort_popular_opinion:0 "[GetDistrictType('temple_district').GetName] passa a ter uma [building_need|E] pelo artigo de conforto favorito de sua [culture|E]. Atendê-la concede @popular_opinion_icon![popular_opinion|E]"
+ doctrine_parameter_clerical_function_temple_district_votive_maa_toughness:0 "O [GetDistrictType('temple_district').GetName] ganha um [building_need|E] pela sua oferta de voto [culture|E], concedendo [stationed|E] [men_at_arms|E] [toughness|E] quando encontrado"

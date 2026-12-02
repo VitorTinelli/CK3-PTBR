@@ -87,3 +87,5 @@
  can_move_domicile_estate_realm_tt:0 "[estate|E] não pode ser movido para fora do [owner.GetTopLiege.GetPrimaryTitle.GetDefinitiveName]"
  can_move_domicile_estate_same_location_tt:0 "[estate|E] já está localizado em [province_temp.GetBaronyNameExplicitly]"
  can_move_domicile_estate_war_tt:0 "[estate|E] não pode ser movido enquanto houver uma [war|E] em andamento no [owner.GetTopLiege.GetPrimaryTitle.GetDefinitiveName]"
+ can_move_domicile_estate_republic_tt:0 "[patricians|E] só pode mudar seus [domicile|E] para seus [republic_possessive|E] [county_capital|E]"
+ can_move_domicile_company_market_capital_tt:0 "[merchants|E] só pode mudar seus [company|E] para um [market_capital|E]"

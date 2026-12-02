@@ -1,0 +1,20 @@
+﻿l_spanish:
+ luxury_contract_invalidated_title:0 "Contrato de Luxo Invalidado"
+ luxury_contract_invalidated_desc:0 "O [luxury_contract|E] em andamento foi invalidado"
+ task_contract_luxury_contract_desc_title:0 "As oportunidades lucrativas não esperam por ninguém!"
+ msg_luxury_contract_appear.t:0 "Novo Contrato de Luxo"
+ msg_luxury_contract_appear.desc:0 "Surgiu um [luxury_contract|E] ([luxury_contract.GetType.GetName|V]) em [destination.GetBaronyNameExplicitly], no território de [destination.GetCounty.GetTitle.GetName]"
+
+ menagerie_acquisition_contract:0 "Aquisição de Animal Exótico"
+ menagerie_acquisition_contract_contract:0 "$menagerie_acquisition_contract$"
+ menagerie_acquisition_desc_title:0 "$task_contract_luxury_contract_desc_title$"
+ menagerie_acquisition_desc:0 "Em [TaskContract.GetTaker.GetCapitalLocation.GetBaronyNameExplicitly], todos falam dos animais exóticos da distante região de [TaskContract.GetLocation.GetCounty.GetTitle.GetDeJureLiege.GetDeJureLiege.GetBaseNameNoTier]. Obter uma dessas criaturas demonstraria a riqueza e a influência de [TaskContract.GetTaker.GetPrimaryTitle.GetNameNoTooltip|l]!"
+ menagerie_acquisition_request:0 "Adquira um animal exótico pelos meios que estiverem ao seu alcance"
+ menagerie_acquisition_success_standard_artifact_tt:0 "Receba $creature$ como [artifact|E] de [domicile|E]"
+
+ find_curio_contract:0 "Obter uma Raridade"
+ find_curio_contract_contract:0 "$find_curio_contract$"
+ find_curio_desc_title:0 "$task_contract_luxury_contract_desc_title$"
+ find_curio_desc:0 "Artefatos intrigantes podem ser adquiridos na distante região de [TaskContract.GetLocation.GetCounty.GetTitle.GetDeJureLiege.GetDeJureLiege.GetBaseNameNoTier]. São objetos que mostrariam a toda a população de [TaskContract.GetTaker.GetCapitalLocation.GetBaronyNameExplicitly] a riqueza e a influência de [TaskContract.GetTaker.GetPrimaryTitle.GetNameNoTooltip|l]!"
+ find_curio_request:0 "Adquira uma raridade ou um manuscrito intrigante pelos meios que estiverem ao seu alcance"
+ find_curio_success_standard_artifact_tt:0 "Receba $curio$ ou $book$ como [artifact|E] de [domicile|E]"

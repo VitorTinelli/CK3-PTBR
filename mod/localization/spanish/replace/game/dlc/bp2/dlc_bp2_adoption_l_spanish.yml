@@ -23,3 +23,8 @@
  we_are_alike_tt:0 "Nós temos [traits|E] em comum: $VALUE|=+0$"
  youre_my_friend_tt:0 "Você é meu [friend|E]: $VALUE|=+0$"
  youre_my_guardian_tt:0 "Você é meu [guardian|E]: $VALUE|=+0$"
+ ambition_merchant_tt:0 "A vida de um comerciante se encaixa nas minhas ambições: $VALUE|=+0$"
+ merchant_adoption_heir_tt:0 "Eu me tornaria seu [heir|E] $VALUE|=+0$"
+ merchant_adopt_interaction:0 "Bem-vindo à família"
+ merchant_adopt_interaction_desc:0 "Como um mercante, você pode [adopt|E] [recipient.GetShortUINameNoTooltip] em seu [house|E]"
+ merchant_adoption_child_tt:0 "[recipient.GetShortUIName] se torna parte de seu [house|E]"

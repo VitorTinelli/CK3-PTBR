@@ -1,0 +1,9 @@
+﻿l_spanish:
+ trade_league.1001.t:0 "[recipient.Custom2('AppropriateGreetingPositive', ROOT.Char)]"
+ trade_league.1001.desc:0 "Aceitamos seu convite para ingressar na [ROOT.Char.GetConfederation.GetName].\n\nQue a sorte sempre nos favoreça!"
+ trade_league.1001.a:0 "Excelente"
+ msg_trade_league_leadership_changed:0 "Nova Liderança da Liga: [actor.GetShortUINameNoTooltip]"
+ msg_trade_league_leadership_changed_desc:0 "[actor.GetUIName|U] [CharHaveHas( actor )] assumiu o lugar de [recipient.GetUIName] como [trade_league_leader|E] da [league_to_lead.GetName]"
+ msg_trade_league_leader_succeeded:0 "Nova Liderança da Liga: [new_league_leader.GetShortUINameNoTooltip]"
+ msg_trade_league_leader_succeeded_desc:0 "Após a saída de [former_league_leader.GetUIName], [new_league_leader.GetUIName] assume como [trade_league_leader|E] da [confederation.GetName]"
+ msg_trade_league_leader_succeeded_no_predecessor_desc:0 "[new_league_leader.GetUIName|U] assume como [trade_league_leader|E] da [confederation.GetName]"

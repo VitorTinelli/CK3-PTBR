@@ -406,3 +406,7 @@
  populist_faction_short_effect_desc_admin:0 "Quer que a [state_faith|E] corresponda à sua própria"
  trait_track_peasant_leader:0 "Notoriedade"
  trait_track_peasant_leader_desc:0 "Infame e temido entre os nobres, reverenciado e idolatrado nas histórias populares."
+ republic_popular_faction:0 "Revolta de capital"
+ republic_popular_faction_desc:0 "Um [faction|E] popular no [capital|E] que exige o [ruler|E] abordar as queixas do povo.\n\nEsta Facção ocorre quando um capital tem baixo [popular_opinion|E]. Enquanto o povo insatisfação não é tratada, eles continuarão a se tornar lentamente mais descontente, até que eles levantam o problema com o seu [liege|E].\n\nO resultado da Facção depende do nível atual de opinião popular. Quanto menor a opinião popular, mais grave o resultado para a régua.\n\nIsso pode ser resolvido quer aumentando a opinião popular do [county|E], ou aumentando [control|E] suficientemente alto ao ponto em que nega o progresso descontentante do parecer popular."
+ FACTION_REPUBLIC_POPULAR_NAME:0 "$republic_popular_faction$"
+ republic_popular_faction_short_effect_desc:0 "Exige que o governante se dirija às queixas do povo."

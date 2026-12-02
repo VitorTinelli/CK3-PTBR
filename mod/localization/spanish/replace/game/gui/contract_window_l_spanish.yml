@@ -77,3 +77,7 @@
  task_contract_reward_effect_success_success_standard_desc:0 "$task_contract_reward_effect_success_standard_desc$"
  task_contract_tab_failure:0 "Falhas Potenciais"
  task_contract_tab_success:0 "Recompensas Potenciais"
+ TASK_CONTRACT_TRADE_OPPORTUNITY:0 "Oportunidade Comercial"
+ TASK_CONTRACT_TRADE_OPPORTUNITY_PLURAL:0 "Oportunidades Comerciais"
+ TASK_CONTRACT_TRADE_OPPORTUNITY_POSSESSIVE:0 "da Oportunidade Comercial"
+ TASK_CONTRACT_TRADE_OPPORTUNITY_POSSESSIVE_PLURAL:0 "das Oportunidades Comerciais"

@@ -40,3 +40,4 @@
  knight_plural_tt:0 "[GetPlayer.Custom('KnightCulturePlural')]"
  knight_singular:0 "[GetPlayer.Custom('KnightCultureNoTooltip')]"
  knight_singular_tt:0 "[GetPlayer.Custom('KnightCulture')]"
+ KNIGHTS_SUBHEADER_MERCHANT:0 "[associates|E] Elegível"

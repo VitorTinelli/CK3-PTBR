@@ -1213,3 +1213,6 @@
  zealous_missionary_start_decision_other_faith_location:0 "Sua localização deve seguir uma [faith|E] diferente"
  zealous_missionary_start_decision_reward_desc:0 "$zealous_missionary_prep_decision_reward_desc$"
  zealous_missionary_start_decision_tooltip:0 "Eu preciso ser um dos bons [ROOT.Char.GetFaith.GetAdherentNamePluralNoTooltip]"
+ gdp_recently_became_merchant_decision_cooldown_tt:0 "Você tem sido um [merchant|E] por #V 5 anos#!"
+ gdp_become_adventurer_debtors_to_contracts_tt:0 "@alert_icon! #M Seus empréstimos serão perdoados, e qualquer devedor anterior adicionado ao seu [contact_list|E]#!"
+ gdp_become_adventurer_debts_transferred_tt:0 "@alert_icon! #M Suas dívidas serão passadas para o seu sucessor#!"

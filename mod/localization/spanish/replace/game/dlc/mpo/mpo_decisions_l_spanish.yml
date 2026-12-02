@@ -653,3 +653,8 @@
  world_khorasan_tooltip:0 "Corasão"
  world_steppe_tarim_tooltip:0 "Bacia de Tarim"
  world_transoxiana_tooltip:0 "Transoxiana"
+ leave_confederation_decision_league:0 "Abandonar a Liga"
+ leave_confederation_decision_desc_league:0 "Eu já fiquei com meus colegas membros da liga o tempo suficiente, eles não são mais úteis para mim ou para mim, e é hora de deixá-los para trás, se eles não sobreviverem depois, esse é o problema deles, não meu."
+ leave_confederation_decision_tooltip_league:0 "Deixe seu [trade_league|E] e abandone os privilégios compartilhados por seu [trade_league_members_short|E]"
+ trade_league_member_lose_opinion_tt:0 "Cada [trade_league_member|E] perde #N 20#! [opinion|E] de #high você#!"
+ leaver_destroyed_trade_league_tt:0 "[leaver.GetShortUIName] desfez seu [trade_league|E]"

@@ -422,3 +422,8 @@
  south_indian:0 "Índio do Sul"
  turkic:0 "$the_great_steppe_sub_region_steppe_central$ $turkic_group$"
  turkic_west:0 "$the_great_steppe_sub_region_steppe_west$ $turkic_group$"
+ RULER_DESIGNER_OPEN_MERCHANT:0 "[LobbyHelperWindow.GetTryStartLandlessDesigningDesc( Character.Self, 'merchant' )]"
+ RULER_DESIGNER_OPEN_MERCHANT_TT:0 "#T Crie Mercador#!\nJogue como um [merchant|E] com [Character.GetShortUINameNoTooltip] como seu [merchant_patron|E]"
+ RULER_DESIGNER_OPEN_REPUBLIC:0 "[LobbyHelperWindow.GetTryStartLandlessDesigningDesc( Character.Self, 'republic' )]"
+ RULER_DESIGNER_OPEN_REPUBLIC_TT:0 "#T Crie família Patrícia#!\nJogue como um [patrician|E] em [Character.GetPrimaryTitle.GetDefinitiveNameNoTooltip]"
+ RULER_DESIGNER_CANT_DESIGN_REPUBLIC_TT:0 ""

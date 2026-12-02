@@ -1733,3 +1733,6 @@
  zoroastrian_restore_high_priesthood_decision_desc:0 "Desde a queda do Império Sassânida e o advento do domínio muçulmano, o verdadeiro sacerdócio [ROOT.Char.GetFaith.GetAdjective] tem definhou no obscuro. É hora de pôr fim a essa vergonha, acender os fogos sagrados por toda nossa terra e trazer o [ROOT.Char.GetFaith.AltPriestTermPlural] de volta ao destaque como os leais aliados de um [ROOT.Char.GetTitleTierName] legítimo."
  zoroastrian_restore_high_priesthood_decision_effect_tooltip:0 "O sacerdócio [THIS.Char.GetFaith.GetAdjective] é estabelecido"
  zoroastrian_restore_high_priesthood_decision_tooltip:0 "O sacerdócio [ROOT.Char.GetFaith.GetAdjective] é estabelecido."
+ you_are_a_merchant_tt:0 "Você é um [GetGovernment('merchant_government').GetNameWithIcon]"
+ visit_genizah_tooltip_trade:0 "Você pode perder [stress|E], ganhar [piety|E], melhorar seu [skills|E], ou encontrar [trade|E] conhecimentos"
+ debase_coinage_county_modifier:0 "Moeda Degradada"

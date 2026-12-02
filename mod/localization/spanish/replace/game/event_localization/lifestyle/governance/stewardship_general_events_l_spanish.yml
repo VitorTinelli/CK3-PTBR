@@ -72,3 +72,5 @@
  stewardship_haggle_expensive_trinket_tt:0 "Você opta pelo trinket caro"
  stewardship_haggle_helpful_trinket_tt:0 "Você opta pelo trinket sugerido"
  stewardship_lifestyle_rank_up_indication:0 "Eu posso ganhar um [perk|E] no [stewardship_lifestyle|E]"
+ merchant_or_peddler_merchant:0 "comerciante"
+ merchant_or_peddler_peddler:0 "mascate"

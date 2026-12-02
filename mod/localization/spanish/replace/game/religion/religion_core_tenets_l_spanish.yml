@@ -570,3 +570,5 @@
  unreformed_syncretic_recipient_opinion_active_county_opinion_name:0 "$faith_syncretic_popular_opinion_active_control$"
  unreformed_syncretic_recipient_opinion_active_opinion_name:0 "$faith_syncretic_opinion_active_control$"
  unreformed_syncretic_recipient_opinion_name:0 "$faith_syncretic_opinion_active_control$"
+ doctrine_parameter_mendicant_seasoned_traveler_trade_capacity:0 "Cada nível da faixa #V $trait_track_danger$#! da faixa [GetTrait('lifestyle_traveler').GetName( GetNullCharacter )] [trait|E] dá [trade_route_capacity_i] adicional [capacity|E]"
+ doctrine_parameter_tenet_legalism_temple_district_control:0 "O [GetDistrictType('temple_district').GetName] ganha um [building_need|E] para [GetTradeGoodType('trade_good_books_paper').GetNameWithIcon], concedendo @control_icon! [control_baseline|E] quando se encontra"

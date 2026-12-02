@@ -52,3 +52,4 @@
  yurt_domicile_title:0 "A $game_concept_yurt$ dos [CHARACTER.GetHouse.GetBaseNameNoTooltip]"
  yurt_domicile_type:0 "$game_concept_yurt$"
  yurt_domicile_type_tooltip:0 "$YURT$"
+ merchant_company_move_desc:0 "#T Move Company#!\nMova o seu [company|E] para outro [barony|E] para obter um novo [merchant_patron|E] e começar a negociar novo [trade_goods|E].\n@alert_icon! #alert_trial Você não poderá movê-lo novamente para [EmptyScope.ScriptValue('estate_move_cooldown_value')|V0] dias#!\n$move_company_interaction.route_alert$\n$move_company_interaction.opportunity_alert$\n$move_company_interaction.patron_alert$\n\n#S Custo:\n#! [GetCostString( DOMICILE_TYPE.GetMoveCost( Character.Self ) )]\n\n#P Clique para mover a sua empresa#!"

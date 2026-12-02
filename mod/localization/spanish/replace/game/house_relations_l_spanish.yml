@@ -136,3 +136,8 @@
  house_relation_set_message_title:0 "Relações Estabelecidas: [HOUSE_RELATION.GetNameNoTooltip|V]"
  house_relation_tooltip:0 "[HOUSE_RELATION.GetLevel.GetDesc]\n"
  house_relation_your_relation_with:0 "A relação da sua [house|E] com a casa [DynastyHouse.GetName]"
+ house_relation_reason_trade_opportunity_friction_desc:0 "[char.GetShortUIName|U] recusou-se a se comprometer com [target_char.GetShortUINameNotMe] sobre a concorrência comercial"
+ house_relation_reason_trade_opportunity_cooperation_desc:0 "[char.GetShortUIName|U] cooperou com [target_char.GetShortUINameNotMe] em questões comerciais"
+ house_relation_reason_share_market_insights_desc:0 "[char.GetShortUIName|U] compartilhava a experiência de bens com [target_char.GetShortUINamePossessive] [company|E]."
+ house_relation_reason_steal_market_insights_desc:0 "[char.GetShortUIName|U] roubou a experiência de bens de [target_char.GetShortUINamePossessive] [company|E]."
+ house_relation_reason_share_market_competitiveness_desc:0 "[char.GetShortUIName|U] competitividade de mercado compartilhada com [target_char.GetShortUINamePossessive] [company|E]."

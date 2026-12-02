@@ -303,3 +303,4 @@
  SUCCESSION_UNSELECT_DESTINY_CHARACTER:0 "Desselecionar"
  succession_heir_leader:0 "assume como líder"
  succession_heir_throne:0 "ascende ao trono"
+ SUCCESSION_EVENT_WINDOW_HEIR_UNDERAGE_MERCHANT:0 "Apenas [ROOT.Char.GetAge] anos, [ROOT.Char.GetSheHe] vai precisar se apoiar em [ROOT.Char.GetHerHis] associados para apoio."

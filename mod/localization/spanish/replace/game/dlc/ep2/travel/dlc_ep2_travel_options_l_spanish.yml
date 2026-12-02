@@ -154,3 +154,4 @@
  tutor_child_option_desc:0 "Levar seu herdeiro ao viajar pelo reino ensinará a ele sobre a vida de um governante."
  tutor_child_option_tt:0 "Crianças que acompanham você nas [holdings|E] em seu [domain|E] poderão aumentar suas habilidades"
  wetlands_danger_reduction.tt:0 "[travel_danger|E] de [travel|E] em Províncias com terrenos alagados ou planícies inundáveis: @travel_danger_icon!#P -25#!"
+ ep3_travel_option_events.0001.market_agent_court_position:0 "“Saudações! [local_character.GetFullName]Eu sei que cada mercado está parado. [location.GetNameNoTooltip]Contrate-me, e seus bens encontrarão compradores antes que seus concorrentes terminem de carregar seus carrinhos.\n\n"

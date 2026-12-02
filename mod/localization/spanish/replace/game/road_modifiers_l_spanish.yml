@@ -1,0 +1,5 @@
+﻿l_spanish:
+ road_modifiers_default:0 "[road|E]"
+ ROAD_MODIFIERS_TIER:0 "[road_tier|E] $TIER$"
+ TRADE_ROUTE_ROAD_MODIFIERS:0 "[road_tier|E]"
+ PROVINCE_ROAD_MODIFIERS:0 "[road_tier|E]"

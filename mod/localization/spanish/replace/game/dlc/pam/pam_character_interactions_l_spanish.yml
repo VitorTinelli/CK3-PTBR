@@ -1647,3 +1647,4 @@
  pam_interactions_events.0084.a:0 "Obedecerei."
  pam_interactions_events.0084.a.tt:0 "A [war|E] contra [puppet_or_actor.GetShortUIName] termina em uma [white_peace|E]"
  pam_interactions_events.0084.b:0 "Não abandonarei a guerra!"
+ make_external_ruler_puppet_as_merchant_creditor_tt:0 "Você é um [merchant|E] com o [GetLaw('company_purpose_creditor').GetName] [company_purpose|E] e [recipient.GetShortUIName] é [hooked|E]"

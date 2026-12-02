@@ -51,3 +51,5 @@
  interaction_category_vassal_suzerain:0 "Suserano"
  interaction_category_vassal_tributary:0 "Tributário"
  interaction_category_vassal_vassal:0 "Vassalo"
+ market_owner_filter_tag_desc:0 "Interações[market_owner|E]"
+ INTERACTION_SELECTED_DISTRICT:0 "[District.GetType.GetName] em [District.GetHolding.GetName]"

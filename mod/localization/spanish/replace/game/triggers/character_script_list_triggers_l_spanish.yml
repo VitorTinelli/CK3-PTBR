@@ -6,6 +6,7 @@
  ANY_IN_DE_JURE_ALL_GLOBAL:0 "Qualquer [titles|E] de jure"
  ANY_IN_DE_JURE_ALL_THIRD:0 "Qualquer [titles|E] de jure de [TITLE.GetName]"
  ANY_LIVING_CHARACTER:0 "Qualquer personagem vivo:"
+ ALL_OF_CHARACTERS_RELATIONS:0 "Todas as [relations|E] de [CHARACTER.GetShortUIName]:"
  ANY_OF_CHARACTERS_RELATIONS:0 "Qualquer um dos [relations|E] de [CHARACTER.GetShortUIName]:"
  ANY_OF_CHARACTERS_VASSALS:0 "Qualquer um dos [vassals|E] de [CHARACTER.GetShortUIName]:"
  ANY_OF_CHARACTERS_VASSALS_COUNT:0 "$PARAMETERS$ dos [vassals|E] de [CHARACTER.GetShortUIName]:"

@@ -280,3 +280,4 @@
  visit_seer:0 "Visitar um Vidente"
  visit_seer_desc:0 "Pode ter algumas dicas e truques para sobreviver na Idade Média."
  wedding_type_murder_valid_tt:0 "Você já realizou um [GetActivityType('activity_wedding').GetName] Sangrento nos últimos 15 anos"
+ activity_carnival_predicted_cost:0 "O custo de um [GetActivityType( 'activity_carnival' ).GetNameNoTooltip] é afetado principalmente por [activity_type|E] o [activity_options|E] que você seleciona."

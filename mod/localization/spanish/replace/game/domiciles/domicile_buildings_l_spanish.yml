@@ -757,3 +757,8 @@
  workshop_textile_04_domicile_building:0 "Oficina de Tecelão"
  workshop_textile_05_domicile_building:0 "Tecelão Artesão"
  workshop_textile_06_domicile_building:0 "Oficina de Tecelão de Seda"
+ domicile_building_parameter_merchant_infection_chance_buff_5:0 "[company|E] ganha #P maior resistência#! adicional à [epidemics|E]"
+ domicile_building_parameter_merchant_infection_chance_buff_4:0 "[company|E] ganha #P maior resistência#! adicional à [epidemics|E]"
+ domicile_building_parameter_merchant_infection_chance_buff_3:0 "[company|E] ganha #P resistência moderada#! adicional a [epidemics|E]"
+ domicile_building_parameter_merchant_infection_chance_buff_2:0 "[company|E] ganha #P resistência moderada#! adicional a [epidemics|E]"
+ domicile_building_parameter_merchant_infection_chance_buff_1:0 "[company|E] ganha #P moderada resistência#! a [epidemics|E]"

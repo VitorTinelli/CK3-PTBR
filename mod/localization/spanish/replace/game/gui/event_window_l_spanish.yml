@@ -175,3 +175,5 @@
  select_this_option:0 " para selecionar esta opção\n"
  shift_key_plus:0 "Shift+"
  tooltip_open_scheme_view:0 "#I Visualizar tramas#!"
+ EVENT_WINDOW_OPTION_AVAILABLE_VISIT_HOLDING_MARKET:0 "Esta opção permite que você visite o mercado local."
+ EVENT_WINDOW_OPTION_AVAILABLE_VISIT_HOLDING_MARKET_RECRUITMENT:0 "Esta opção permite recrutar associados"

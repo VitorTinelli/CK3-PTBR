@@ -73,7 +73,7 @@
  fp1_trade_events.1131.d.tt:0 "Você luta contra os Nords à moda antiga"
  fp1_trade_events.1131.d:0 "Vamos banir esses invasores como sempre fizemos."
  fp1_trade_events.1131.desc:0 "Uma horda de piratas desconexos, homens livres sem terra, filhos menores desesperados e outros delinquentes diversos se juntaram a [attacker.GetFirstName] em sua proposta de ataque aos meus domínios.\n\nEmbora o tamanho da força seja formidável, eles carecem de disciplina ou lealdade, com cada mercenário caçado focado exclusivamente no que podem conseguir da guerra, em primeiro lugar e acima de tudo.\n\nAo contrário de um inimigo convencional, pode ser possível simplesmente lidar diretamente com os invasores. Talvez um acordo possa ser feito..."
- fp1_trade_events.1131.t:0 "A Ameaça Northerner"
+ fp1_trade_events.1131.t:0 "A Ameaça do Norte"
  fp1_trade_events.1171.a:0 "[partner.GetSheHe|U] #EMP faz#! um argumento bastante convincente..."
  fp1_trade_events.1171.b.tt:0 "Todos os efeitos acima, além de..."
  fp1_trade_events.1171.b:0 "Que gesto bonito! Para uma amizade eterna!"

@@ -76,3 +76,5 @@
  CHALLENGE_ACHIEVEMENT_TOOLTIP:0 "[SelectLocalization(GUIAchievement.GetAchievement.IsUnlocked, 'ACHIEVEMENT_UNLOCKED', 'ACHIEVEMENT_LOCKED')]\n#high;bold [GUIAchievement.GetName]#!\n[GUIAchievement.GetDescription]"
  CHALLENGE_CHARACTER_INFO:0 "#high;bold [BookmarkCharacter.GetName]#!, #medium [ChallengeCharacter.GetAge]#!"
  CHALLENGE_CHARACTER_SUGGESTION:0 "#high;bold Personagem da Semana#!"
+ BOOKMARK_SUBTITLE_NEW_MERCHANT:0 "Crie um Mercador"
+ BOOKMARK_CUSTOM_CHARACTER_SUBHEADING_MERCHANT:0 "“Seda”"

@@ -11,7 +11,7 @@ python3 tools/build.py
 
 O validador confere o formato dos arquivos, a codificação UTF-8 com BOM, o cabeçalho de idioma, chaves duplicadas e a presença dos identificadores de referência. O pacote gerado fica em `dist/ck3-ptbr-completo.zip`.
 
-A lista `qa/required-keys.txt` é a referência de cobertura para CK3 1.20.0.4. Ela deve ser revisada quando o projeto adotar uma nova versão do jogo. A presença de uma chave não comprova a qualidade da tradução nem seu carregamento em uma tela específica.
+A lista `qa/required-keys.txt` reúne a referência de cobertura do CK3 1.20.0.4 e as chaves identificadas para Seda e Prata e seus sistemas associados no CK3 1.21.0. Ela deve ser revisada quando o projeto adotar uma nova versão do jogo. A presença de uma chave não comprova a qualidade da tradução nem seu carregamento em uma tela específica.
 
 ## Verificação no jogo
 

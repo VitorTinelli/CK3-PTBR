@@ -527,3 +527,4 @@
  scheme_physique_good_2:0 "[GetTrait('physique_good_2').GetName( owner.Self )]: $VALUE|+0=$"
  scheme_physique_good_3:0 "[GetTrait('physique_good_3').GetName( owner.Self )]: $VALUE|+0=$"
  united_political_agents_modifier_tt2:0 "$united_political_agents_modifier$: $VALUE|+0=$"
+ TRADE_SCHEME:0 "Comércio"

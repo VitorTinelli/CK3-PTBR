@@ -779,3 +779,4 @@
  train_tournament_decision.tt:0 "Você e seus $knight_culture_player_plural$ irão aprimorar suas habilidades. Se bem-sucedido, isso aumentará sua [prowess|E] para os eventos marciais de um próximo [GetActivityType('activity_tournament').GetName]."
  win_contest_intent:0 "Triunfo"
  win_contest_intent_desc:0 "Vencer as competições neste [GetActivityType( 'activity_tournament' ).GetName], a qualquer custo. Isso frequentemente leva a recompensas aumentadas de [progress_to_victory|E] e opções e eventos especiais."
+ ACTIVITY_GUEST_MERCHANT:0 "[ROOT.Char.GetSheHe|U] é um [merchant|E]: $VALUE|=+0$"

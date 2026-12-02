@@ -190,3 +190,6 @@
  tooltip_tribal_elector_vote_elder:0 "[candidate.GetSheHe|U] é um ancião venerável: $VALUE|=+0$"
  tooltip_tribal_elector_vote_relative:0 "[candidate.GetSheHe|U] pertence ao meu clã: $VALUE|=+0$"
  tooltip_tribal_elector_vote_stranger:0 "[candidate.GetSheHe|U] não é da minha tribo: $VALUE|=+0$"
+ tooltip_republic_elector_vote_slander_desc:0 "[candidate.GetHerHis|U] [house|E] foi caluniado: $VALUE|=+0$"
+ tooltip_republic_elector_vote_against_ruler_heir:0 "[candidate.GetSheHe|U] é a família do governante: $VALUE|=+0$"
+ tooltip_republic_elector_vote_oldtimer_heir:0 "[title.GetHolder.GetShortUINameNoFormat|U] [CharAreIs(title.GetHolder)] não passado [title.GetHolder.GetHerHisYour] prime: $VALUE|=+0$"

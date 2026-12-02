@@ -182,3 +182,5 @@
  tenet_polyamory_new_beloved_modifier_desc:0 "Um novo amado deixa este personagem nas nuvens."
  tenet_purgatory_sin_penalty_modifier:0 "Dívida de Punição"
  tenet_purgatory_sin_penalty_modifier_desc:0 "Um pecado confessado é um pecado perdoado, mas a dívida de punição que ele acarretou não é por isso cancelada. O que não é pago nesta vida é cobrado na próxima, e os fiéis podem ver muito bem qual dos dois este personagem escolheu."
+ pam_bishop_or_merchant_modifier:0 "Visto para favorecer a moeda sobre a fé"
+ pam_bishop_or_merchant_modifier_desc:0 "Este personagem favorece a moeda sobre a fé."

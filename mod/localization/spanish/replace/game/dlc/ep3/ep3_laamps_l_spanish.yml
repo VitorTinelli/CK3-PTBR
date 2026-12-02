@@ -74,3 +74,5 @@
  observatory_estate_building:0 "Observatório"
  scholars_office_estate_building:0 "Escritório do estudioso"
  unowned_domicile_name:0 "[DOMICILE_TYPE.GetNameNoTooltip] em [TITLE.GetNameNoTooltip]"
+ patrician_family_name_001:0 "[new_patrician.GetHouse.GetBaseNameNoTooltip] [new_patrician.Custom('GetNobleFamilySuffix')]"
+ fleeing_republic_landless_adventurer_created_message_eradicate_tt:0 "Marcado como um inimigo do Estado, [new_landless_adventurer.GetShortUINamePossessive|U] tomou a estrada aberta para escapar da perseguição."

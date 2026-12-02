@@ -422,3 +422,4 @@
  zealot_disapproves_war_victory_opinion:0 "[GetVassalStance( 'zealot' ).GetTextIcon][GetVassalStance( 'zealot' ).GetName] Desaprova [victory|E] Ofensiva"
  zealot_disapproves_war_white_peace_defender_opinion:0 "[GetVassalStance( 'zealot' ).GetTextIcon][GetVassalStance( 'zealot' ).GetName] Desaprova [white_peace|E]"
  zealot_vassal_disapproves_studying_faith_opinion:0 "[GetVassalStance( 'zealot' ).GetTextIcon][GetVassalStance( 'zealot' ).GetName] Desaprova Estudar a [faith|E]"
+ spy_opinion:0 "Espião Ilícito"

@@ -1,0 +1,6 @@
+﻿l_spanish:
+ IN_QUEUE_DISTRICT_TITLE:0 "#T #high Em fila:#! [DISTRICT_TYPE.GetNameNoTooltip]#!\n\n"
+ BUILD_QUEUE_ITEM_LOCATION_DISTRICT:0 "Novo Distrito em [QueueOrConstructionItem.GetHolding.GetName]"
+ BUILD_QUEUE_ITEM_LOCATION_DISTRICT_NO_TOOLTIP:0 "Novo Distrito em [QueueOrConstructionItem.GetHolding.GetNameNoTooltip]"
+ BUILD_QUEUE_ITEM_TOOLTIP_CONCEPT_DISTRICT:0 "[district|E]"
+ BUILD_QUEUE_WINDOW_TITLE:0 "Construção"

@@ -90,3 +90,4 @@
  VASSAL_LIMIT_MINIMUM_MODIFIER:0 "@warning_icon! Abaixo do Mínimo"
  VASSAL_LIMIT_OVERRUN_EFFECT:0 "  [levies|E] do Vassalo: $LEVY|+%0$\n  [taxes|E] do Vassalo: $TAX|+%0$"
  VASSAL_LIMIT_OVERRUN_EFFECT_NOMAD:0 "  [herd|E] de Vassalo: $HERD|+%0$"
+ REALM_WINDOW_DIPLOMACY_TOOLTIP_CONFEDERATION_MEMBER_TITLE:0 "$TAB$[TITLE.GetName|U]: [TITLE.MakeScope.ScriptValue('tgp_bloc_house_member_count_value')|0V] #weak ([TITLE.GetName])#!"

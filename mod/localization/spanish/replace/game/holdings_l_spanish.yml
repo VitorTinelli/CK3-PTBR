@@ -69,3 +69,5 @@
  temple_citadel_holding_concept_key:0 "[temple_citadel|E]"
  tribal_holding:0 "Tribo"
  tribal_holding_concept_key:0 "[tribe|E]"
+ province_size_level_0:0 "#high#!"
+ province_size_level_10:0 "#high Cidade do Mundo#!"

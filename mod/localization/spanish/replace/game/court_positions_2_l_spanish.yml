@@ -147,3 +147,5 @@
  master_of_hunt_court_position_task_regular_game_tt:0 "Todo ano, seu $master_of_hunt_court_position$ tem a chance de [hunt_sighting_no_prefix|E] caça comum para você [GetActivityType('activity_hunt').GetTextIcon][GetActivityType('activity_hunt').GetName]\n$master_of_hunt_court_position_task_generic_tt$"
  must_have_an_equipped_illustrious_court_artifact:0 "Você #bold não#! possui um [court_artifact|E] #V Ilustre#! equipado"
  must_have_upgradeable_artifact_tt:0 "Você #bold não#! possui um [artifact|E] equipado que possa ser aprimorado"
+ antiquarian_court_position_task_exibit_artifacts_merchant:0 "$antiquarian_court_position_task_exibit_artifacts$"
+ antiquarian_court_position_task_exibit_artifacts_merchant_desc:0 "$antiquarian_court_position_task_exibit_artifacts_desc$"

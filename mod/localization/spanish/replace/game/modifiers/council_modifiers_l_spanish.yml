@@ -164,3 +164,5 @@
  tax_collector_free_rein_modifier_desc:0 "Esse personagem concedeu liberdade generosa ao coletor de impostos para calcular a renda devida."
  warfare_tutor:0 "Instrutor de Guerra"
  warfare_tutor_desc:0 "Ao ajudar alguém a estudar guerra, este personagem aprendeu algo sobre o assunto também."
+ task_republic_trade_logistics_modifier:0 "Logística do Comércio"
+ task_republic_market_oversight_modifier:0 "Supervisão de Mercado"

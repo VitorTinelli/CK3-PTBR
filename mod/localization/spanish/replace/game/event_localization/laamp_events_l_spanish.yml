@@ -1633,3 +1633,6 @@
  target_character_liege:0 "[Select_CString(TARGET_CHARACTER.IsIndependentRuler, 'Independente', 'Vassalo de')][Select_CString(TARGET_CHARACTER.IsIndependentRuler, \"\", TARGET_CHARACTER.GetLiege.GetName)]"
  world_africa_sahara_provisions_usage_multiplier_modifier:0 "Província Sahariana"
  world_africa_sahara_provisions_usage_multiplier_modifier_desc:0 "Esta província está sujeita à plena ira do poderoso Saara (ou uma de suas cadeias montanhosas adjacentes) — apenas um tolo ou um expert tentaria atravessá-la."
+ ep3_laamps.0030.t.merchant:0 "Além de [old_primary_title.GetDefinitiveNameNoTooltip|l]"
+ ep3_laamps.0030.merchant:0 "Em meu lugar, [laamp_inheritor.GetFirstName], um [laamp_inheritor.Custom('GetRegionalUrbanEliteTerm')] local assumiu o controle do negócio da empresa que eu recentemente agonizei."
+ ep3_laamps.0100.desc_merchant:0 "Mal pude acreditar quando recebi [recipient.GetTitledFirstNamePossessive] Assentirei minha oferta, finalmente estarei em pé de igualdade com nobreza, com terra para chamar de minha.\n\nUm comerciante não mais, eu sou o novo [ROOT.Char.GetTitleAsNameNoTooltip] de [ROOT.Char.GetPrimaryTitle.GetBaseNameNoTier],"

@@ -104,3 +104,4 @@
  ecumenical_council_planner_debate_third:0 "O terceiro debate discutirá"
  ecumenical_council_planner_debate_topic_doctrine:0 "$ORDINAL$ [DoctrineType.GetGroup.GetName( GetPlayer.GetFaith )|V] [doctrine|E] $ecumenical_council_planner_debate_change$"
  ecumenical_council_planner_debate_topic_tenet:0 "$ORDINAL$ [TenetType.GetName( GetPlayer.GetRite )|V] [core_tenet|E] $ecumenical_council_planner_debate_change$"
+ GOVERNMENT_ADJECTIVE_ICON_MERCHANT:0 "[Character.Custom('GetGovernmentIcon')] [Character.GetGovernment.GetAdjective]"

@@ -1060,3 +1060,4 @@
  win_influence_war_opinion:0 "Expandiu Meu Reino"
  your_house_is_dominant_reason:0 "[recipient.GetShortUIName|U] não se atreve a recusar um [dominant_family|E]: $VALUE|=+0$"
  your_house_is_powerful_reason:0 "[recipient.GetShortUIName|U] admira uma [powerful_family|E]: $VALUE|=+0$"
+ NEGOTIATE_SETTLEMENT_MERCHANT_TT:0 "[merchant|E] [titles|E] não pode ser oferecido"

@@ -1,0 +1,9 @@
+﻿l_spanish:
+ has_trade_route_modifier_global:0 "Tem o Modificador: $MODIFIER$"
+ not_has_trade_route_modifier_global:0 "Não tem Modificador: $MODIFIER$"
+ has_trade_route_modifier_third:0 "[TRADE_ROUTE.GetName] tem modificador: $MODIFIER$"
+ not_has_trade_route_modifier_third:0 "[TRADE_ROUTE.GetName] não tem Modificador: $MODIFIER$"
+ has_trade_market_modifier_global:0 "Tem o Modificador: $MODIFIER$"
+ not_has_trade_market_modifier_global:0 "Não tem Modificador: $MODIFIER$"
+ has_trade_market_modifier_third:0 "[TRADE_MARKET.GetName] tem modificador: $MODIFIER$"
+ not_has_trade_market_modifier_third:0 "[TRADE_MARKET.GetName] não tem Modificador: $MODIFIER$"

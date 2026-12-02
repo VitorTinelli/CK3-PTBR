@@ -296,3 +296,5 @@
  vassal_stance_filter:0 "Postura de Vassalo"
  wanua_government_filter_option:0 "$game_concept_wanua$"
  wanua_government_filter_option_desc:0 "Mostrar apenas personagens no [government|E] [wanua|E]"
+ merchant_government_filter_option:0 "$game_concept_merchant$"
+ merchant_government_filter_option_desc:0 "Apenas os personagens mostram com [merchant_i|E] [merchant|E] [government|E]"

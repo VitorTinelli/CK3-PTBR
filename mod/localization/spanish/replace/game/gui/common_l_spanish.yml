@@ -119,3 +119,5 @@
  cooltip_spouse_listing:0 "[spouse|E]: [ROOT.Char.GetPrimarySpouseOrBetrothed.GetName]"
  cooltip_unmarried_listing:0 "Solteiro"
  rite_dynamic_icon:0 "@$icon_key$!"
+ COA_REALM_SUZERAIN_INFO_MERCHANT:0 "@tributary_merchant![client|E]\n[merchant_patron|E]: "
+ DEBUG_POTENTIAL_TRADE_GOOD_KEYS:0 "Potenciais Mercadorias:"

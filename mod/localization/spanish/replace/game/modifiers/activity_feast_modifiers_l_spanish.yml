@@ -93,3 +93,5 @@
  feast_well_fed_dog_modifier_desc:0 "O cachorro deste personagem observa fixamente sempre que ele leva comida à boca."
  i_am_corteous_guest_modifier:0 "Convidado Cortês"
  i_am_corteous_guest_modifier_desc:0 "Este personagem é excepcionalmente cortês e considerado com seu anfitrião, onde quer que esteja."
+ feast_used_trade_market_alcohol_modifier:0 "Exigência de Festas"
+ feast_used_trade_market_alcohol_modifier_desc:0 "Os bens de convívio deste mercado foram desviados para uso privado de um comerciante em sua festa."
