@@ -1,0 +1,7 @@
+﻿l_english:
+ government_authority_administrative:0 "[imperial_bureaucracy|E]"
+ government_authority_crown:0 "[crown_authority|E]"
+ government_authority_revoke_retract_crown:0 "limitado"
+ government_authority_revoke_retract_tribe:0 "alta"
+ government_authority_tribe:0 "[tribal_authority|E]"
+ tribal_reform_clan:0 "clã"

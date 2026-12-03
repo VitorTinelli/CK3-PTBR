@@ -1,0 +1,3 @@
+﻿l_english:
+ GAIN_FROM_ALL_BLOOD_BROTHERS:0 "De [blood_brothers|E]"
+ blood_brother_and_tier:0 "[blood_brother|E] de [CHARACTER.GetPrimaryTitle.GetTierAsNameNoTooltip]"

@@ -1,0 +1,13 @@
+﻿l_english:
+ add_character_realm_to_sub_region_third:0 "[realm|E] d[Select_CString( Character.IsFemale, 'a', 'o' )] [Character.GetShortUIName] será adicionado a [SituationSubRegion.GetName] de [Situation.GetName]"
+ add_character_realm_to_sub_region_third_past:0 "[realm|E] d[Select_CString( Character.IsFemale, 'a', 'o' )] [Character.GetShortUIName] foi adicionado a [SituationSubRegion.GetName] de [Situation.GetName]"
+ add_dejure_title_to_sub_region_third:0 "[LandedTitle.GetName] será adicionado a [SituationSubRegion.GetName] de [Situation.GetName]"
+ add_dejure_title_to_sub_region_third_past:0 "[LandedTitle.GetName] foi adicionado a [SituationSubRegion.GetName] de [Situation.GetName]"
+ add_manual_participant_third:0 "[Character.GetShortUIName] será adicionado como participante em [Situation.GetName]"
+ add_manual_participant_third_past:0 "[Character.GetShortUIName] foi adicionado como participante em [Situation.GetName]"
+ remove_character_realm_from_sub_region_third:0 "[realm|E] d[Select_CString( Character.IsFemale, 'a', 'o' )] [Character.GetShortUIName] será removido de [SituationSubRegion.GetName] de [Situation.GetName]"
+ remove_character_realm_from_sub_region_third_past:0 "[realm|E] d[Select_CString( Character.IsFemale, 'a', 'o' )] [Character.GetShortUIName] foi removido de [SituationSubRegion.GetName] de [Situation.GetName]"
+ remove_dejure_title_from_sub_region_third:0 "[LandedTitle.GetName] será removido de [SituationSubRegion.GetName] de [Situation.GetName]"
+ remove_dejure_title_from_sub_region_third_past:0 "[LandedTitle.GetName] foi removido de [SituationSubRegion.GetName] de [Situation.GetName]"
+ remove_manual_participant_third:0 "[Character.GetShortUIName] será removido como participante em [Situation.GetName]"
+ remove_manual_participant_third_past:0 "[Character.GetShortUIName] foi removido como participante em [Situation.GetName]"

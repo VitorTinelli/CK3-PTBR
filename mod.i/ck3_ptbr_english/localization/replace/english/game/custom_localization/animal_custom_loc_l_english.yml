@@ -1,0 +1,9 @@
+﻿l_english:
+ animal_monkey:0 "macaco"
+ animal_warthog:0 "javali"
+ get_canine:0 "canina"
+ get_feline:0 "felina"
+ hate_cats:0 "gatos"
+ hate_dogs:0 "cães"
+ love_cat:0 "gato"
+ love_dog:0 "cão"
