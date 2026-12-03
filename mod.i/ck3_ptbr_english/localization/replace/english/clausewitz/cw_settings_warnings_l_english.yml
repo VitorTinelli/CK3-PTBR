@@ -1,0 +1,3 @@
+﻿l_english:
+ RECOMMENDED_GUI_SCALE:0 "Ultrapassar $VALUE|%0$ fará as interfaces aparecerem fora da tela"
+ RECOMMENDED_GUI_SCALE_TOO_HIGH:0 "#X Ultrapassar $VALUE|%0$ fará as interfaces aparecerem fora da tela#!"

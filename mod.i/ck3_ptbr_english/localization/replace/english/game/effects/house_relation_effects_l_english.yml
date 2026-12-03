@@ -1,0 +1,9 @@
+﻿l_english:
+ CLEARED_HOUSE_RELATION_EFFECT:0 "[house_relation|E] entre [DYNASTY_HOUSE.GetName]-[DYNASTY_HOUSE_2.GetName] terminou"
+ I_CLEAR_HOUSE_RELATION_EFFECT:0 "[house_relation|E] entre [DYNASTY_HOUSE.GetName]-[DYNASTY_HOUSE_2.GetName] terminou"
+ change_house_relation_fraction_third:0 "[house_relation|E] dos [HOUSE_RELATION.GetName] [Select_CString( GreaterThan_CFixedPoint( '(CFixedPoint)$STEPS|q$', '(CFixedPoint)0.0'), '#P melhorou#!', '#N piorou#!' )] de [HouseRelation.GetLevel.GetName] em direção a [HOUSE_RELATION_LEVEL.GetName] ($STEPS|+=%^$)"
+ change_house_relation_third:0 "[house_relation|E] dos [HOUSE_RELATION.GetName] [Select_CString( GreaterThan_CFixedPoint( '(CFixedPoint)$STEPS|q$', '(CFixedPoint)0.0'), '#P melhorou#!', '#N piorou#!' )] de [HouseRelation.GetLevel.GetName] para [HOUSE_RELATION_LEVEL.GetName] ($STEPS|+=%^$)"
+ impact_house_relation_to_be_established_global:0 "Estabelecer [house_relation|E] entre [DYNASTY_HOUSE.GetName] e [DYNASTY_HOUSE_2.GetName] no nível inicial de [HOUSE_RELATION_LEVEL.GetName]"
+ impact_house_relation_to_change_level_global:0 "[house_relation|E] para [HOUSE_RELATION.GetName] [Select_CString( GreaterThan_CFixedPoint( '(CFixedPoint)$STEPS|q$', '(CFixedPoint)0.0'), '#P melhora#!', '#N piora#!' )] de [OLD_HOUSE_RELATION_LEVEL.GetName] para [NEW_HOUSE_RELATION_LEVEL.GetName] ($STEPS|+=%^$)"
+ impact_house_relation_to_progress_towards_level_global:0 "[house_relation|E] para [HOUSE_RELATION.GetName] [Select_CString( GreaterThan_CFixedPoint( '(CFixedPoint)$STEPS|q$', '(CFixedPoint)0.0'), '#P melhora#!', '#N piora#!' )] de [HOUSE_RELATION.GetLevel.GetName] em direção a [HOUSE_RELATION_LEVEL.GetName] ($STEPS|+=%^$)"
+ set_house_relation_third:0 "[house_relation|E] entre [DYNASTY_HOUSE.GetName]-[DYNASTY_HOUSE_2.GetName] mudou para [HOUSE_RELATION_LEVEL.GetName|V]"

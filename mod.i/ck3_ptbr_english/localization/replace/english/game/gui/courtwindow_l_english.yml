@@ -1,0 +1,3 @@
+﻿l_english:
+ COURT:0 "Tribunal de [CourtWindow.GetCharacter.GetUINameNoTooltip]"
+ COURT_SCENE_EDITOR_DEV_CAM_DESC:0 "Câmera de Desenvolvedor"

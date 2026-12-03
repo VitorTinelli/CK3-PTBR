@@ -1,0 +1,5 @@
+﻿l_english:
+ influence_house_ambition_outcome.1003.desc:0 "Expus a você as ambições da minha casa e a nossa visão para esta república.\n\nPeço, portanto, que aceite minha proposta de alinhar as ambições de nossas duas casas pelo bem da república."
+ influence_house_ambition_outcome.1003.a:0 "Sim. Mudaremos nossa ambição."
+ influence_house_ambition_outcome.1003.b:0 "Não. Manteremos nosso rumo."
+ house_relation_reason_aligned_house_ambitions_desc:0 "Nossas Casas Alinharam suas Ambições"

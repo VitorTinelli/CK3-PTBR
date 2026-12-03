@@ -1,0 +1,12 @@
+﻿l_english:
+ gdp_merchant_patron_contract.0001.t:0 "[task_contract.GetType.GetName]: [patron.Custom('GetRoomPlural')|U] de [patron.GetTitleAsNameNoTooltip]"
+ gdp_merchant_patron_contract.0001.desc:0 "[patron.GetTitledFirstName] é [patron.GetWomanMan] de grande prestígio. Nobres, sacerdotes, mercadores e plebeus de [patron.GetPrimaryTitle.GetBaseNameNoTierNoTooltip] e de terras mais distantes disputam [patron.GetHerHis] atenção e patrocínio.\n\nPara manter a companhia em [patron.GetHerHis] boas graças, precisamos agir com franqueza e cautela. Um rival astuto pode nos ofuscar, e basta um descuido para desaparecermos de [patron.GetHerHis] vista.\n\nNosso negócio precisa estar sempre na boca das pessoas mais influentes de [patron.GetCapitalLocation.GetBaronyNameExplicitlyNoTooltip]."
+ gdp_merchant_patron_contract.0002.t:0 "$gdp_merchant_patron_contract.0001.t$: Sucesso!"
+ gdp_merchant_patron_contract.0002.desc:0 "[patron.GetTitledFirstName] não resistiu às minhas histórias sobre terras distantes e os caminhos que se cruzam no mundo do comércio. A cada noite, à mesa do banquete, ouvia atentamente cada palavra.\n\nPosso voltar à companhia com a certeza de que [patron.GetFirstNameNoTooltip] nos considera parceiros valiosos e amigos bem-vindos.\n\nNossa reputação cresceu muito em [patron.GetCapitalLocation.GetBaronyNameExplicitlyNoTooltip], e certamente a notícia da minha influência chegará a terras mais distantes antes de mim."
+ gdp_merchant_patron_contract.0003.t:0 "$gdp_merchant_patron_contract.0001.t$: Fracasso!"
+ gdp_merchant_patron_contract.0003.desc:0 "[patron.GetTitledFirstName] solicitou minha presença cada vez menos. Será que fiz algo errado? A frieza dos cortesãos de [patron.GetCapitalLocation.GetBaronyNameExplicitlyNoTooltip] confirma [patron.GetHerHis] desagrado.\n\nSerá que minhas histórias entediaram [patron.GetHerHim]? Será que falei demais sobre as vicissitudes do comércio? Será que ultrapassei algum limite invisível das #EMP boas maneiras da nobreza#!?\n\nSó me resta voltar à companhia, conter os danos e pôr as coisas de volta nos eixos..."
+ gdp_impressed_patron_modifier:0 "Patrono Impressionado"
+ gdp_impressed_patron_modifier_desc:0 "As tentativas de conquistar as boas graças do patrono deram resultado."
+ gdp_impressed_patron_critical_modifier:0 "Patrono Impressionado"
+ gdp_dismissive_patron_modifier:0 "Patrono Indiferente"
+ gdp_dismissive_patron_modifier_desc:0 "As tentativas deste mercador de conquistar as boas graças de seu patrono pouco efeito tiveram."
