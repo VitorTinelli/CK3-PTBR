@@ -69,3 +69,4 @@
  unify_region_decision_confirm:0 "Unificar a Região"
  unify_region_decision_desc:0 "Unificar todos os povos na minha região #EMP é um esforço digno e justo!"
  unify_region_decision_tooltip:0 "Solidifique seu domínio sobre a região da sua capital"
+ custom_ireland_prosperity_growth:0 "$MOD_MONTHLY_PROSPERITY_GROWTH_FACTOR$ na [GetGeographicalRegion('custom_ireland').GetName] [region|E]"

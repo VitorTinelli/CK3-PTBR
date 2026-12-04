@@ -818,3 +818,6 @@
  msg_trade_league_trade_war_war_invalidated_message:0 "O [war.GetName] terminou: os dois [trade_leagues|E] não mais disputam o mesmo [trade_markets|E], ou um deles não tem mais um [trade_league_leader|E]."
  league_trade_war_posts_tt:0 "Cada [trade_post|E] detido por #bold [defeated_league.GetName]#! em um [trade_market|E] compartilhado com #bold [victorious_league.GetName]#! é desmontado"
  league_trade_war_monopolies_tt:0 "Cada [trade_monopoly|E] detido por #bold [defeated_league.GetName]#! nesses mercados está quebrado"
+ mongol_invasion_loot_prosperity_tt:0 "[prosperity|E] dos [county|E] serão #N metade#!"
+ not_attack_gg_during_repose_tt:0 "O [GetSituation('guelph_ghibelline').GetName] [situation_phase|E] está em [GetSituationType('guelph_ghibelline').GetPhaseType('repose').GetName] e você não pode atacar [recipient.Custom('GetGuelphGhibellineConcept')] apoiadores"
+ league_commune_cb_proclaimed_tt:0 "Os burgos de #bold [commune_county.GetName]#! proclamam uma comuna sob uma área de [patrician|E], fundando um município independente de [republic|E]."

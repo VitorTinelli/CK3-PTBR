@@ -732,3 +732,7 @@
  feature_wood_decoration_none:0 "A madeira foi lixada para um acabamento suave."
  feature_wood_decoration_painted_pattern:0 "A madeira foi pintada com [Artifact.GetFeatureText('decoration_pattern')]."
  feature_wood_decoration_varnish:0 "A madeira foi envernizada para dar um brilho rico e escuro."
+ hide_plumage:0 "plumagem"
+ hide_feathers:0 "penas"
+ hide_fur:0 "pelagem"
+ hide_hide:0 "pele"

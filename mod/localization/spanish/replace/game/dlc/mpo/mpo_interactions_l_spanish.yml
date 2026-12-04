@@ -528,3 +528,4 @@
  unlock_leave_confederation_decision_tt:0 "Pode usar o #high $leave_confederation_decision$#! [decision|E]"
  msg_left_confederation:0 "Confederado Perdido: [left_confederation.GetShortUINameNoTooltip]"
  msg_left_confederation_desc:0 "[left_confederation.GetUIName|U] [CharHaveHas( left_confederation )] deixou o [confederation.GetName]"
+ GOLD_INTERACTION_ACCEPTANCE_SEND_OPTION:0 "Gastando [gold_i] [gold|E]: $VALUE|=+0$"

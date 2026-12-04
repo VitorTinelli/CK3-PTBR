@@ -63,3 +63,7 @@
  num_domicile_buildings_third:0 "[DOMICILE.GetName] tem $COMPARATOR$ $NUM|V0$ edifícios construídos"
  provisions_global:0 "O [DOMICILE.GetName] tem $COMPARATOR$ $NUM|V0$ [provisions|E]"
  provisions_third:0 "[DOMICILE.GetName] tem $COMPARATOR$ $NUM|V0$ [provisions|E]"
+ current_acumen_third:0 "[DOMICILE.GetName] tem $COMPARATOR$ $NUM|V0$ Acume"
+ not_current_acumen_third:0 "[DOMICILE.GetName] não #bold#! têm $COMPARATOR$ $NUM|V0$ Acumen"
+ current_acumen_global:0 "O [DOMICILE.GetName] tem $COMPARATOR$ $NUM|V0$ Acumen"
+ not_current_acumen_global:0 "O [DOMICILE.GetName] faz #bold não#! tem $COMPARATOR$ $NUM|V0$ Acumen"

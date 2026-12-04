@@ -232,3 +232,4 @@
  greeting_vassal_relative_liked:0 "[ROOT.Char.Custom2('GreetingToFamily', second)]"
  top_liege_title_from_any_vassal:0 "[ROOT.Char.GetTopLiege.GetPrimaryTitle.MakeScope.Var('administrative_ui_special_title').Title.GetHolder.GetTitleAsNameNoTooltip]"
  top_liege_title_from_any_vassal_possessive:0 "[ROOT.Char.GetTopLiege.GetPrimaryTitle.MakeScope.Var('administrative_ui_special_title').Title.GetHolder.GetTitleAsNamePossessiveNoTooltip]"
+ form_of_address_my_mistressmaster:0 "minha [ROOT.Char.Custom('MistressMaster')]"

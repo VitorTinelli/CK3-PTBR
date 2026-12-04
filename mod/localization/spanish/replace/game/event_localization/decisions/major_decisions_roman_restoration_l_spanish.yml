@@ -201,3 +201,4 @@
  roman_restoration.1204.b:0 "Espero que seu traseiro choramingão fique cheio de lascas no Trono."
  roman_restoration.1204.desc_vassal:0 "Eu te arranquei da sujeira, e posso te jogar de volta lá! Você não achou mesmo que #EMP Constantinopla#!, o último pilar da erudição nesta terra desprezível, poderia ser sua! Nem mesmo seu menor dedo do pé é digno de pisar em suas brilhantes ruas! Devolva-a, ou então o Chifre de Ouro será seu poço de afogamento — Eu mesmo te lançarei lá, se for necessário."
  roman_restoration.1204.t:0 "[Select_CString( ROOT.Char.IsFemale, 'Sua', 'Seu' )] [ROOT.Char.Custom('GirlBoy')] Miserável,"
+ custom_roman_aegyptus_tt:0 "Cada [county|E] em [GetGeographicalRegion('custom_roman_aegyptus').GetName]"

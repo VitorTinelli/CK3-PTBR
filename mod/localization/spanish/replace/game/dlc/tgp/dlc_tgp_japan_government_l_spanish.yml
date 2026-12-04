@@ -165,3 +165,4 @@
  tgp_is_in_ceremonial_house_tt:0 "[THIS.Char.GetShortUIName|U] é membro da [ceremonial_house|E] #weak ([THIS.Char.GetTopLiege.GetPrimaryTitle.MakeScope.Var('administrative_ui_special_title').Title.GetHolder.GetHouse.GetName|V])#!"
  tgp_is_japanese_governor_trigger:0 "Você é um [governor|E] [GetGovernment('japan_administrative_government').GetName]"
  tgp_realm_has_ceremonial_liege_tt:0 "[THIS.Char.GetTopLiege.GetPrimaryTitle.GetDefinitiveName|U] tem um [ceremonial_liege|E]"
+ japanese_kampaku_not_administrative_desc:0 "NÃO tem um [administrative_government|E]"

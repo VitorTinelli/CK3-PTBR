@@ -339,3 +339,6 @@
  travel_start_event.1090.t_activity_journey:0 "Expedição: Rumo a [location.Custom('GetSpecialBuildingPrefix')][location.GetHolding.GetSpecialBuildingType.GetNameNoTooltip]!"
  travel_start_event.1090.t_activity_roaming:0 "$activity_roaming$: Na Estrada Novamente"
  travel_start_event.1090.t_activity_survey:0 "$activity_survey$: Supervisando as Terras"
+ building_wieliczka_mines_destination_desc:0 "No fundo do solo, o [GetBuildingType('wieliczka_mines_01').GetName] tem abundância de sal. Isto é evidente em todas as ruas, uma vez que o comércio de sal permeia este lugar inteiramente."
+ building_gurganj_bazaar_01_destination_desc:0 "Os [GetBuildingType('gurganj_bazaar_01').GetName] ventos através de becos ensolarados sob torres turquesa, cheios de cheiros de cominho e lã. Os comerciantes barganham tapetes e marfim, suas vozes ecoando sob cúpulas que refletem o comércio histórico e império do deserto."
+ building_tabriz_bazaar_01_destination_desc:0 "Ao caminhar pelo [GetBuildingType('tabriz_bazaar_01').GetName], o ar ressoa com vozes de terras distantes. Brilha sob canopies tecidos como comerciantes me exortam a provar seus doces e ver suas sedas vibrantes. Cada troca revela um vislumbre da energia vibrante da cidade."

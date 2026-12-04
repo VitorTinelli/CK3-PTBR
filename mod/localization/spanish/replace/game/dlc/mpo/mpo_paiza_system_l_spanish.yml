@@ -163,3 +163,5 @@
  paiza_yurt_gold_percent_3:0 "[GetDomicileBuilding('camp_fire_capering_fools').GetName]: aumento de lucro de #P +20%#!"
  will_abuse_paiza_reason:0 "Planeja abusar do Paiza: $VALUE|=+0$"
  yurt_paiza_bonuses_generic:0 "Efeitos comerciais adicionais de seus [yurt_buildings|E]:"
+ mpo_decisions_events.0111.b.success:0 "O Gurkhan é misericordioso."
+ mpo_decisions_events.0111.b.failure:0 "O Gurkhan está indignado."

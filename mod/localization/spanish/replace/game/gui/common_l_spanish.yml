@@ -121,3 +121,6 @@
  rite_dynamic_icon:0 "@$icon_key$!"
  COA_REALM_SUZERAIN_INFO_MERCHANT:0 "@tributary_merchant![client|E]\n[merchant_patron|E]: "
  DEBUG_POTENTIAL_TRADE_GOOD_KEYS:0 "Potenciais Mercadorias:"
+ DEBUG_TITLE_TYPE:0 "Tipo de título: [TitleType.GetName]"
+ DEBUG_TITLE_TREASURY:0 "Tesouro: $VALUE$"
+ DEBUG_TITLE_TREASURY_BUDGET:0 "Orçamento do Tesouro"

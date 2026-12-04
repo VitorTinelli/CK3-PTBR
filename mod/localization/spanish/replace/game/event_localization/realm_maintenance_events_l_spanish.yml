@@ -32,3 +32,4 @@
  realm_maintenance.2001.desc_murdered:0 "Após a trágica e #EMP infeliz#! morte [Select_CString( previous_holder.IsFemale, 'da', 'do' )] [previous_holder.Custom2('MyCharacterIntroduction', ROOT.Char)], a responsabilidade de liderar o vasto [title.GetTierAsNameNoTooltip] agora recai sobre meus ombros."
  realm_maintenance.2001.t:0 "[Select_CString( ROOT.Char.IsFemale, 'A Nova', 'O Novo' )] [ROOT.Char.GetTitleAsNameNoTooltip|U]"
  realm_maintenance.2001.t_ceremonial_regent:0 "Administrador do [ROOT.Char.GetPrimaryTitle.GetTierAsNameNoTooltip]"
+ realm_maintenance.1001.term_end:0 "[new_liege.GetTitledFirstName] tornou-se o seu novo [liege|E] depois de ganhar o [election|E] no final do mandato anterior"

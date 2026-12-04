@@ -543,3 +543,8 @@
  tour_travel.3140.t:0 "Fora dos Muros"
  underdog_animal_contest_modifier:0 "Animal Feio Coroado"
  underdog_animal_contest_modifier_desc:0 "Este personagem escolheu um animal de aparência simples como o vencedor de um concurso de beleza."
+ regional_farm_animal_dromedary:0 "dromedário"
+ regional_farm_animal_donkey:0 "burro"
+ regional_farm_animal_camel_possessive:0 "camelos"
+ regional_farm_animal_horse_possessive:0 "de cavalo"
+ regional_farm_animal_donkey_possesive:0 "do burro"

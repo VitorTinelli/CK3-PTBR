@@ -1,0 +1,3 @@
+﻿l_spanish:
+ voting_session_concluded_title:0 "Sessão de votação encerrada"
+ VOTING_SESSION_ALREADY_ONGOING_FOR_REALM:0 "#X @warning_icon! O domínio de [CHARACTER.GetName] já tem uma sessão de votação em andamento#!"

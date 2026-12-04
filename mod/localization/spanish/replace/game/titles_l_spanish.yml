@@ -31198,3 +31198,5 @@
  c_merchant_zen:0 "$dynn_Zen$ $c_republic_suffix$"
  c_merchant_zen_article:0 "$DEFAULT_TITLE_NAME_ARTICLE$"
  c_corfu:0 "Corfu"
+ h_carolingian_as_hre:0 "Sacro Império Romano"
+ jurchen_can_create_heritage_tooltip:0 "Deve ter $heritage_tungusic_name$ [heritage|E] para ser capaz de criar este [title|E]"

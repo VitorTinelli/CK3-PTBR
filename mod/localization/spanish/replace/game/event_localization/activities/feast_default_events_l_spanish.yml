@@ -573,3 +573,8 @@
  tales_of_knightly_valor_modifier:0 "Contos de Valor Cavaleiresco"
  tales_of_knightly_valor_modifier_desc:0 "Aspirantes corajosos, alguns não melhores que vagabundos, imploram para servir ao lado dos cavaleiros deste personagem."
  feast_default.6231.a.merchant:0 "Alguém, traga um vendedor de vinho!"
+ feast_default.6101.c.traits:0 "Você deve ter o [GetTrait('shy').GetName( GetNullCharacter )] ou [GetTrait('reclusive').GetName( GetNullCharacter )] [trait|E]"
+ feast_default.6111.f:0 "\"De qualquer forma... todos, já contei sobre o meu último empreendimento?\""
+ feast_default.6231.d.japanese_manor:0 "\"Vamos fazer a minha própria produção.\""
+ feast_default.6231.e:0 "\"Entre no armazém da empresa.\""
+ feast_default.6231.f:0 "\"Conheço o tipo certo!\""

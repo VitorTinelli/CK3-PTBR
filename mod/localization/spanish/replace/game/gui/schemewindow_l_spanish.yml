@@ -528,3 +528,7 @@
  scheme_physique_good_3:0 "[GetTrait('physique_good_3').GetName( owner.Self )]: $VALUE|+0=$"
  united_political_agents_modifier_tt2:0 "$united_political_agents_modifier$: $VALUE|+0=$"
  TRADE_SCHEME:0 "Comércio"
+ SCHEME_WINDOW_PUSH_FOR_ADVANTAGES_TT:0 "Empurre para as vantagens"
+ SCHEME_ANTIQUARIAN_APTITUDE_MODIFIER:0 "O seu [GetCourtPositionType('antiquarian_court_position').GetName()] [aptitude|E]: $VALUE|+0=$"
+ SCHEME_WINDOW_OPEN_PUSH_FOR_ADVANTAGES_TT:0 "Tentativa de ganhar mais [scheme_opportunity_opportunities|E] para o seu [Scheme.GetName] [scheme|E]\n[SelectLocalization(GetPlayer.MakeScope.HasFlag('push_for_advantage_cooldown'), 'SCHEME_WINDOW_OPEN_PUSH_FOR_ADVANTAGES_COOLDOWN_TT', '')]"
+ SCHEME_WINDOW_OPEN_PUSH_FOR_ADVANTAGES_COOLDOWN_TT:0 "@warning_icon! #X Indisponível em vantagens até [GetCurrentDateWithDiff( GetVarTimeRemaining( GetPlayer.MakeScope, 'push_for_advantage_cooldown') )]#!"

@@ -214,3 +214,4 @@
  tradition_group_regional:0 "Regional"
  tradition_group_ritual:0 "Ritual"
  tradition_group_societal:0 "Social"
+ INNOVATION_GAIN_BREAKDOWN_PROSPERITY:0 "Média [prosperity|E] de [CULTURE.GetNameNoTooltip] [counties|E]"

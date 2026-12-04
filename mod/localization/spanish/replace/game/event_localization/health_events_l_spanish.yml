@@ -497,3 +497,6 @@
  risky_wound_treatment.tt:0 "Um tratamento arriscado pode ter ótimos resultados, mas também pode piorar os sintomas ou causar lesões permanentes"
  safe_diseaste_treatment.tt:0 "Um tratamento seguro pode aliviar temporariamente os sintomas e tem poucos riscos"
  safe_wound_treatment.tt:0 "Um tratamento seguro pode aliviar temporariamente a dor e tem poucos riscos"
+ health.3001.a.poor:0 "[high_skill_option.GetFirstNameNoTooltip] parece entusiasmado, se nada mais."
+ health.3001.e.average:0 "Aparentemente, [excellent_skill_option.GetFirstNameNoTooltip] é bastante experiente."
+ health.3001.e.poor:0 "[excellent_skill_option.GetFirstNameNoTooltip] parece entusiasmado, se nada mais."

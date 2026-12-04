@@ -57,3 +57,8 @@
  shrine_of_wealthgod:0 "Grande Santuário de [ROOT.Province.GetCounty.GetFaith.WealthGodName|U]"
  shrine_of_wisdom:0 "Santuário da Sabedoria"
  wargods_rest:0 "Descanso do [ROOT.Province.GetCounty.GetFaith.WarGodNamePossessive|U]"
+ legendary_shrine_desc:0 "Além de ser um feito da engenharia, este santuário é um refúgio seguro para peregrinos e devotos. Sua grandiosidade atesta a piedade de quem o mandou erguer. Embora não seja considerado um local sagrado, fez do condado um importante centro religioso da região."
+ legendary_palace_desc:0 "Um grande e vasto palácio com jardins circundantes e campos de caça. Esta luxuosa morada não só proporciona conforto e entretenimento a qualquer governante que se hospeda nele, mas também funciona como um símbolo de status de riqueza e poder."
+ legendary_statue_desc:0 "A imagem de um governante lendário agora feito imortal em pedra. Este monumento não só celebra as grandes obras de seu comissário, mas qualquer um que a tenha dentro de seu domínio reivindica custódia da lenda em si."
+ legendary_watchtower_desc:0 "Este monumento enorme e imponente não é meramente assustador na sua presença, mas também é uma fortaleza altamente defensável em seu próprio direito e é usado para defender o reino contra os aspirantes a invasores."
+ legendary_hunting_lodge_desc:0 "Este local tornou-se famoso por sua estranha e lendária vida selvagem, e assim uma vasta cabana de caça foi construída aqui para proporcionar conforto aos caçadores que procuram tornar seus nomes imortais."

@@ -135,3 +135,8 @@
  COMPANY_DIRECTION_TAB_BUTTON:0 "Direção"
  COMPANY_DIRECTION_VALUE_CHANGE_TOWARD_ENNOBLED:0 "#low [HouseUnityChangelogEntry.GetDate.GetString]:#! [HouseUnityChangelogEntry.GetCharacter.GetName] - [company_direction|E] [HouseUnityChangelogEntry.GetProgress|M] progresso em direção [company_sentiment_concerted_i] [company_sentiment_concerted|E]"
  COMPANY_DIRECTION_VALUE_CHANGE_TOWARD_RAPACIOUS:0 "#low [HouseUnityChangelogEntry.GetDate.GetString]:#! [HouseUnityChangelogEntry.GetCharacter.GetName] - [company_direction|E] [Abs_int32( HouseUnityChangelogEntry.GetProgress )|M] progresso em direção [company_sentiment_divided_i] [company_sentiment_divided|E]"
+ HOUSE_VIEW_FOUNDED_TT:0 "Fundada por [DynastyHouse.GetFounder.GetName]"
+ HOUSE_VIEW_NOBLE_HOUSE:0 "Nobre [house|E]"
+ HOUSE_UNITY_AFFECT_INCREASE_LEVEL:0 "Para atingir este nível, tome [house_unity_unifying_actions|E] para membros de seu [house|E] para aumentar [house_unity|E]"
+ HOUSE_UNITY_AFFECT_DECREASE_LEVEL:0 "Para atingir este nível, leve [house_unity_devisive_actions|E] para membros do seu [house|E] para diminuir [house_unity|E]"
+ NO_HOUSE_RELATION:0 "Não [house_relation|E]"

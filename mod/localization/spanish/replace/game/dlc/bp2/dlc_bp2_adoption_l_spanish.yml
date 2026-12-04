@@ -28,3 +28,4 @@
  merchant_adopt_interaction:0 "Bem-vindo à família"
  merchant_adopt_interaction_desc:0 "Como um mercante, você pode [adopt|E] [recipient.GetShortUINameNoTooltip] em seu [house|E]"
  merchant_adoption_child_tt:0 "[recipient.GetShortUIName] se torna parte de seu [house|E]"
+ ambition_adventurer_tt:0 "A vida de um aventureiro se adapta às minhas ambições: $VALUE|=+0$"
