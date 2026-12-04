@@ -208,3 +208,4 @@
  the_christian_church_sub_region_core_desc:0 "$game_concept_christendom_desc$"
  the_christian_church_subject_effects:0 "Súdito"
  the_christian_church_subject_effects_concept:0 "[subject|E]"
+ CHRISTIAN_CHURCH_INVESTITURE_AWAITING_COUNCIL:0 "#weak Aguardando decisão do conselho#!"

@@ -175,3 +175,7 @@
  random_insult_adjective_vile:0 "vil"
  random_insult_adjective_wretched:0 "miserável"
  tutored_me_opinion:0 "Tutorou-me"
+ bp1_yearly_2050_compromise_prosperity_modifier:0 "Prosperidade Melhorada"
+ bp1_yearly_2050_compromise_prosperity_modifier_desc:0 "Permitir o compartilhamento de conhecimento e apoiar a educação aumenta a prosperidade neste condado."
+ bp1_yearly_2050_prosperity_modifier:0 "Prosperidade Muito Melhor"
+ bp1_yearly_2050_prosperity_modifier_desc:0 "Para permitir o compartilhamento de conhecimento e apoiar a educação aumenta muito a prosperidade neste condado."

@@ -162,3 +162,4 @@
  custom.ten_most_powerful_vassals:0 "Seus dez vassalos mais poderosos presentes em sua coroação"
  forced_to_kneel_opinion:0 "Forçado a Ajoelhar-se"
  happened_because_intent_tt:0 "#EMP #low Sua Intenção [THIS.Char.GetInvolvedActivityIntent.GetName] causou este evento#!#!"
+ coronation_events_klank.1014.prosperity_gain:0 "A sua reforma despojou o seu [vassal|E] [domains|E] de, no total, #P [ROOT.Char.MakeScope.Var('prosperity_lost').GetValue]#! [prosperity|E]. O seu [stewardship|E] e [learning|E] [skills|E] permitem-lhe distribuir #P [ROOT.Char.MakeScope.Var('prosperity_gain_percent').GetValue] %#! dele em seu [domain|E]."

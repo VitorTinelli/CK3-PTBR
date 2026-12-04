@@ -193,3 +193,5 @@
  tooltip_republic_elector_vote_slander_desc:0 "[candidate.GetHerHis|U] [house|E] foi caluniado: $VALUE|=+0$"
  tooltip_republic_elector_vote_against_ruler_heir:0 "[candidate.GetSheHe|U] é a família do governante: $VALUE|=+0$"
  tooltip_republic_elector_vote_oldtimer_heir:0 "[title.GetHolder.GetShortUINameNoFormat|U] [CharAreIs(title.GetHolder)] não passado [title.GetHolder.GetHerHisYour] prime: $VALUE|=+0$"
+ tooltip_scandinavian_elective_prosperity:0 "Total [prosperity|E], modificado por [faith|E] e [heritage|E]: $VALUE|=+0$"
+ tooltip_tribal_elective_prosperity:0 "\"Total [prosperity|E], modificado por [faith|E] e [heritage|E]: $VALUE|=+0$"

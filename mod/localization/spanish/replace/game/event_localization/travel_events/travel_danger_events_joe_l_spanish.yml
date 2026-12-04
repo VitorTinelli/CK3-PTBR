@@ -140,3 +140,4 @@
  travel_danger_events.6040.wet:0 "Nossa passagem por este maldito [ROOT.Char.GetCurrentLocation.Custom('GetTerrainTypePlural')] tem sido tensa, fraturando os nervos e a energia enquanto avançamos pelo úmido pegajoso, espantando insetos e tentando ficar secos."
  travel_stealing_food_modifier:0 "Provisões Roubadas"
  travel_stealing_food_modifier_desc:0 "Nobres que viajaram por este condado se serviram dos produtos de seus súditos."
+ travel_danger_events.6030.mold_toast:0 "Arrepende-se de comer mofo."

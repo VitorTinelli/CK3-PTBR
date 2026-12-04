@@ -189,3 +189,6 @@
  rite_of_worthiness_trickery_strong_hooks_t5:0 "Você possui pelo menos #V [EmptyScope.ScriptValue('num_trickster_mandala_strong_hooks_t5')]#! [strong_hooks|E]"
  tgp_compelled_religious_uniformity_county_modifier:0 "Estímulo à Fidelidade"
  tgp_compelled_religious_uniformity_county_modifier_desc:0 "Este condado recebeu os benefícios de um esforço organizado para converter seus vizinhos à sua fé."
+ rite_of_worthiness_serenity_capital_prosperity_t3:0 "O seu [capital|E] [holding|E] tem pelo menos um [owner.Custom('GetCapitalHoldingBuildingLevel02')]"
+ rite_of_worthiness_serenity_capital_prosperity_t4:0 "O seu [capital|E] [holding|E] tem pelo menos um [owner.Custom('GetCapitalHoldingBuildingLevel03')]"
+ rite_of_worthiness_serenity_capital_prosperity_t5:0 "O seu [capital|E] [holding|E] tem um [owner.Custom('GetCapitalHoldingBuildingLevel04')]"

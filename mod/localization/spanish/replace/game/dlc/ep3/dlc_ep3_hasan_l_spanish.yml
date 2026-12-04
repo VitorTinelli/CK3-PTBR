@@ -96,3 +96,4 @@
  unlock_final_hasan_decisions_1_tt:0 "Ganhe acesso à [decision|E] [GetDecisionWithKey('hasan_agitate_the_populace').GetName]"
  unlock_final_hasan_decisions_2_tt:0 "Ganhe acesso à [decision|E] [GetDecisionWithKey('hasan_found_the_assassins').GetName]"
  unlock_final_hasan_decisions_3_tt:0 "Ganhe acesso à [decision|E] [GetDecisionWithKey('hasan_ignite_the_flames').GetName]"
+ 0_or_below_popular_opinion_tt:0 "[popular_opinion|E] é #V 0#! ou inferior"

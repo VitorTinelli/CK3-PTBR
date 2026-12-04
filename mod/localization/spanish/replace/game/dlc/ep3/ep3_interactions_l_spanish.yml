@@ -1061,3 +1061,7 @@
  your_house_is_dominant_reason:0 "[recipient.GetShortUIName|U] não se atreve a recusar um [dominant_family|E]: $VALUE|=+0$"
  your_house_is_powerful_reason:0 "[recipient.GetShortUIName|U] admira uma [powerful_family|E]: $VALUE|=+0$"
  NEGOTIATE_SETTLEMENT_MERCHANT_TT:0 "[merchant|E] [titles|E] não pode ser oferecido"
+ ep3_ennobled_adventurer_modifier_tt_3:0 "Ganhos [GetModifier('ep3_ennobled_adventurer_modifier_3').GetNameWithTooltip] para #V 30 anos#! $ep3_ennobled_adventurer_modifier_reason_3$\n$ep3_ennobled_adventurer_modifier_rules$"
+ ep3_ennobled_adventurer_modifier_tt_2:0 "Ganhos [GetModifier('ep3_ennobled_adventurer_modifier_2').GetNameWithTooltip] para #V 20 anos#! $ep3_ennobled_adventurer_modifier_reason_2$\n$ep3_ennobled_adventurer_modifier_rules$"
+ ep3_ennobled_adventurer_modifier_tt_1:0 "Ganhos [GetModifier('ep3_ennobled_adventurer_modifier_1').GetNameWithTooltip] para #V 10 anos#! $ep3_ennobled_adventurer_modifier_reason_1$\n$ep3_ennobled_adventurer_modifier_rules$"
+ contact_list_request_interaction.request_prestige.poor_recipient:0 "[recipient.GetShortUIName|U] tem pouco [prestige]: $VALUE|+=0$"

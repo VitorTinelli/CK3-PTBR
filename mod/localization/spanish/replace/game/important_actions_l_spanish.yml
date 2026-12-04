@@ -1346,3 +1346,7 @@
  action_above_trade_post_limit_desc:0 "Você está acima do seu [trade_post_limit|E] e atualmente tenho [actor.GetNumTradePosts|V] [trade_posts|E] com um limite de [actor.GetMaxTradePosts|V].$action_above_trade_post_limit_help_desc$"
  action_above_trade_post_limit_click:0 "#I Clique para desmontar um [trade_post|E]#!"
  action_above_trade_post_limit_help_desc:0 "\n\n#help [patricians|E] pode ser apenas dono de um número limitado de [trade_posts|E]Ter mais postos comerciais do que seu limite resultará em penalidades, reduzindo seu [trade|E] Você deveria considerar desmontar alguns de seus postos comerciais.#!"
+ action_title_election_combined_unimportant:0 "@warning_icon! #X Você não é um [elector|E] em nenhum destes [elections|E]#!"
+ action_can_select_house_ambition:0 "Você pode selecionar um [house_ambition|E]"
+ action_can_select_house_ambition_desc:0 "Não seleccionou um [house_ambition|E] para o seu [house|E], o que todos os [patricians|E] num [republic|E] podem fazer para declarar a intenção da sua Casa."
+ action_can_select_house_ambition_click:0 "#I Clique para selecionar o seu [house_ambitions|E]#!"

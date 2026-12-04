@@ -139,3 +139,6 @@
  you_are_not_a_minister_desc:0 "Você #bold não#! é um [minister|E]"
  you_are_the_grand_chancellor_desc:0 "Você é o [minister_grand_chancellor|E]"
  you_are_the_minister_of_personnel_desc:0 "Você é o [minister_of_personnel|E]"
+ msg_military_merit_battle_won:0 "Victorioso em batalha"
+ msg_military_merit_siege_won:0 "Cerco bem- sucedido"
+ msg_military_merit_war_won:0 "Campanha Victoriosa"

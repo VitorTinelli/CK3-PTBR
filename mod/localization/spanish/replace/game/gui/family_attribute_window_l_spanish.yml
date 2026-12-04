@@ -24,3 +24,5 @@
  UPGRADE_HOUSE_ASPIRATION_COMMAND_TEXT:0 "Aprimorar a [DynastyHouse.GetHouseAspirationFlavorName] '[HouseAspiration.GetName|V]' da [house|E] [DynastyHouse.GetName] para '[HouseAspiration.GetLevelName( '(int32)$LEVEL|q$' )|V]':\n\n[HouseAspiration.GetLevelDesc( DynastyHouse.Self, '(int32)$LEVEL|q$' )]$COST$"
  UPGRADE_HOUSE_ASPIRATION_COMMAND_TITLE:0 "Aprimorar [DynastyHouse.GetHouseAspirationFlavorNameNoTooltip] [HouseAspiration.GetName]"
  house_aspiration_get_name:0 "[HouseAspiration.GetName]"
+ FAMILY_ATTRIBUTE_WINDOW_HOUSE_AUTOMATIC_LEVELS:0 "Alterações de nível [DynastyHouse.GetHouseAspirationFlavorNameNoTooltip] automaticamente baseadas em requisitos"
+ FAMILY_ATTRIBUTE_WINDOW_HOUSE_UPGRADE_REQUIREMENTS:0 "\n#S Requisitos de atualização:#!"

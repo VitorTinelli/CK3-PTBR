@@ -44,3 +44,4 @@
  share_known_secrets_interaction_outcome_notif_title_puppeteer:0 "Segredos Trocados por [puppet_or_actor.GetShortUIName]"
  share_known_secrets_interaction_recipient_had_no_secrets:0 "[recipient.GetName] não tinha [secrets|E] para compartilhar!"
  share_known_secrets_interaction_recipient_had_no_secrets_puppeteer:0 "[recipient.GetName] não tinha [secrets|E] para compartilhar com [puppet_or_actor.GetShortUIName]!"
+ LEGACY_DYNASTY_CITIES_INCREASE_PROSPERITY:0 "Cada [city|E] aumenta o [prosperity_growth|E] mensal de seu [county|E] em: #P +20%#!"

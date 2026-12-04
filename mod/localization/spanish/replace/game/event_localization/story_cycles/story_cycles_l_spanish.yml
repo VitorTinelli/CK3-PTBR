@@ -86,3 +86,6 @@
  story_slavic_rite_desc:0 "A seu pedido, os devotos irmãos tessalônicos Cirilo e Metódio iniciaram uma missão sagrada para ajudá-lo a evangelizar o reino e adaptar o cristianismo com uma nova escrita nativa para o seu povo."
  story_sycophant:0 "O Bajulador"
  story_sycophant_desc:0 "Um de seus cortesãos, um evidente bajulador, está irritando seus vassalos com sua mera presença."
+ story_cycle_menagerie:0 "Animal Exótico"
+ story_cycle_menagerie_desc:0 "#F Um animal selvagem, acorrentado ao seu lado para o prazer e diversão de seus convidados.#!"
+ CREATURE_INFORMATION_STRING:0 "O [Story.MakeScope.Var('artifact_type').Artifact.GetNameNoTooltip] tem [Story.MakeScope.Var('creature_age_variable').GetValue|0] anos."

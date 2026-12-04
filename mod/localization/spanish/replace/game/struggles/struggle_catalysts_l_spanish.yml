@@ -250,3 +250,5 @@
  catalyst_yearly_influential_house_is_harmonious_minor_desc:0 "Desvio Anual: [EmptyScope.ScriptValue('catalyst_yearly_influential_house_is_harmonious_minor_control_value')|0] $catalyst_yearly_influential_house_is_harmonious_desc$"
  supporter_and_detractor:0 "um [GetTrait('fp3_struggle_supporter').GetName( GetNullCharacter )] e um [GetTrait('fp3_struggle_detractor').GetName( GetNullCharacter )]"
  supporter_and_detractor_caps:0 "Um [GetTrait('fp3_struggle_supporter').GetName( GetNullCharacter )] e um [GetTrait('fp3_struggle_detractor').GetName( GetNullCharacter )]"
+ catalyst_improve_prosperity_vassal_diff_faith_culture:0 "Aumento da prosperidade [struggle_catalyst_catalyst|E]"
+ catalyst_improve_prosperity_vassal_diff_faith_culture_desc:0 "Aumentar o [prosperity|E] de um [county|E] de um [faith|E] diferente ou [culture|E]"

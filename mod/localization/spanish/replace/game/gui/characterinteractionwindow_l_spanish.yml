@@ -53,3 +53,6 @@
  interaction_category_vassal_vassal:0 "Vassalo"
  market_owner_filter_tag_desc:0 "Interações[market_owner|E]"
  INTERACTION_SELECTED_DISTRICT:0 "[District.GetType.GetName] em [District.GetHolding.GetName]"
+ interaction_category_situation:0 "Situação"
+ interaction_category_situation_filter_tag_desc:0 "[situation|E] Interações"
+ assembly_interaction_filter_tag_desc:0 "[assembly|E] Interações"

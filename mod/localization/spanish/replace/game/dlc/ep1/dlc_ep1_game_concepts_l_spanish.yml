@@ -90,3 +90,4 @@
  repair_or_reforge_and_repair:0 "[SelectLocalization( HasDlcFeature( 'court_artifacts' ), 'repair_and_reforge', 'just_repair' )]"
  game_concept_artifact_desc_DLC_merchant:0 "Os artefatos são divididos em duas categorias:\n$BULLET_WITH_TAB$ [inventory_artifacts|E] são usados ou transportados por um personagem\n$BULLET_WITH_TAB$ [domicile_artifacts|E] são colocados em exibição em um [company|E]"
  game_concept_inspiration_i:0 "@inspiration_icon!"
+ game_concept_artifact_desc_DLC_court:0 "Os artefatos são divididos em duas categorias:\n$BULLET_WITH_TAB$ [inventory_artifacts|E] são usados ou transportados por um Caracter\n$BULLET_WITH_TAB$ [court_artifacts|E] residem dentro de um [ruler|E] 's [royal_court|E]"

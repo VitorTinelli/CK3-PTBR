@@ -184,3 +184,5 @@
  tenet_purgatory_sin_penalty_modifier_desc:0 "Um pecado confessado é um pecado perdoado, mas a dívida de punição que ele acarretou não é por isso cancelada. O que não é pago nesta vida é cobrado na próxima, e os fiéis podem ver muito bem qual dos dois este personagem escolheu."
  pam_bishop_or_merchant_modifier:0 "Visto para favorecer a moeda sobre a fé"
  pam_bishop_or_merchant_modifier_desc:0 "Este personagem favorece a moeda sobre a fé."
+ pam_cardinal_order_improve_prosperity_modifier:0 "Ordem Cardinal de Melhoria de Desenvolvimento"
+ pam_cardinal_order_improve_prosperity_modifier_desc:0 "Sob o comando de seu superior, um Cardeal trabalha para fomentar o desenvolvimento dentro da Arquidiocese local."

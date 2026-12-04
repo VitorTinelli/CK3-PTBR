@@ -136,3 +136,5 @@
  temple_authority_toric_doctrine_name:0 "Tórica"
  tenet_communal_identity_chosen_people_desc:0 "Fomos escolhidos por [ROOT.Faith.HighGodName] para um pacto sagrado. Embora isso una nosso povo com um propósito único, pode atuar como um impedimento para conversões."
  tenet_communal_identity_chosen_people_name:0 "Povo Escolhido"
+ doctrine_parameter_halakha_rabbinic_education_competitiveness:0 "[learning|E] e [stewardship|E] [education_traits|E] da categoria 3 e acima dar [competitiveness_i] [trade_competitiveness|E] adicional"
+ doctrine_parameter_halakha_toraic_education_capacity:0 "[learning|E] e [stewardship|E] [education_traits|E] da categoria 3 e acima dar [trade_route_capacity_i] [capacity|E] adicional"

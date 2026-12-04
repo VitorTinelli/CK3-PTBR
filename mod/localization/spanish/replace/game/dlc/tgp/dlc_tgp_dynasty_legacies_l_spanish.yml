@@ -56,3 +56,4 @@
  tgp_sea_legacy_tributary_acceptance:0 "Aceitação de Submissão como [tributary|E]: #P +[EmptyScope.ScriptValue('tgp_sea_legacy_tributary_acceptance_value')|0]#!"
  tgp_southeast_asia_legacy_track_desc:0 "Incorporando a essência da realeza divina"
  tgp_southeast_asia_legacy_track_name:0 "Aspirações Divinas"
+ request_great_project_contribution_interaction_notification:0 "Sois chamados a contribuir para um grande projeto para o bem do Estado e do povo."

@@ -129,3 +129,7 @@
  travel_progress_towards_trait_2_tt:0 "Aumenta o ganho de XP do [trait|E] [GetTrait('lifestyle_traveler').GetName( GetNullCharacter )] de [THIS.Char.GetShortUINamePossessive]"
  travel_progress_towards_trait_3_tt:0 "Aumenta significativamente o ganho de XP do [trait|E] [GetTrait('lifestyle_traveler').GetName( GetNullCharacter )] de [THIS.Char.GetShortUINamePossessive]"
  travel_xp_gain_message:0 "Experiência em [GetTrait('lifestyle_traveler').GetName( GetNullCharacter )]"
+ TRAVEL_DANGER_LOW_PROSPERITY:0 "Perigo de baixo [prosperity|E]"
+ TRAVEL_DANGER_LOW_POPULAR_OPINION:0 "Perigo de baixo [popular_opinion|E]"
+ travel_danger_type_popular_opinion:0 "Opinião do Condado de Baixa"
+ travel_danger_type_popular_opinion_desc:0 "Este [county|E] tem um baixo [popular_opinion|E] de vocês."

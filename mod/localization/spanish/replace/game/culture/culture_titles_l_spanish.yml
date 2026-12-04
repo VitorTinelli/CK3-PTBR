@@ -1396,3 +1396,8 @@
  republic_senator_female:0 "$republic_senator_male$"
  republic_senator_male_domicile:0 "$republic_senator_male$"
  republic_senator_female_domicile:0 "$republic_senator_female$"
+ title_prince_vassal:0 "Principe"
+ title_princess_vassal:0 "Princesa"
+ title_principality_vassal:0 "Principado"
+ spouse_company_holder_male:0 "Mestre."
+ spouse_company_holder_female:0 "Senhora"
