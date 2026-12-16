@@ -246,3 +246,5 @@
  swear_fealty_history:0 "Jurou fidelidade"
  unspecified_history:0 "Ganho"
  usurped_history:0 "Usurpado"
+ term_end_history:0 "Fim do prazo"
+ TITLE_VIEW_APPOINTMENT_FOLLOW:0 "[Title.GetNameNoTooltip] será herdado juntamente com [Title.GetHolder.GetShortUINamePossessive] título #low ( [TitleViewWindow.GetFollowAppointmentTitle.GetName] )#!"

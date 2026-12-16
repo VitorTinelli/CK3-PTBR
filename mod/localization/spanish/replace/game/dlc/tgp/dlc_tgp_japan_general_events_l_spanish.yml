@@ -91,3 +91,4 @@
  tgp_japan_soryo_eradicate_cb_heir_move_manor_to_savior_tt:0 "[loser_heir.GetShortUIName] moverá o [manor|E] [loser_heir.GetHouse.GetName] para [savior.GetCapitalLocation.GetBaronyNameExplicitly]"
  tgp_japan_soryo_eradicate_cb_heir_move_to_cap_tt:0 "Você moverá o [manor|E] [loser.GetHouse.GetName] para [loser_heir.GetTopLiege.GetCapitalLocation.GetBaronyNameExplicitly]"
  tgp_japan_soryo_eradicate_cb_heir_move_to_savior_tt:0 "Você moverá o [manor|E] [loser.GetHouse.GetName] para [savior.GetCapitalLocation.GetBaronyNameExplicitly]"
+ tgp_japan_general.9120.a_no_vows:0 "Está na hora de abandonar o trono..."

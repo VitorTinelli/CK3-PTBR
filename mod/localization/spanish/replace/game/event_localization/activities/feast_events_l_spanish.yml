@@ -222,3 +222,4 @@
  murder_feast_murderer_modifier_desc:0 "Este personagem falhou em proteger $honorary_guest$ em seu banquete."
  feast.2001.desc_merchant:0 "Os convidados se reúnem no corredor, comerciantes de [ROOT.Char.GetCapitalLocation.GetBaronyNameExplicitly] Muitos acordos foram feitos por uma bela xícara de vinho e vinho. [ROOT.Char.Custom('RegionalDrink')] Quem sabe que oportunidades esperam? $feast.2001.desc_outro$"
  feast.7101.outro_merchant:0 "\n\nEm breve, minha hospitalidade será a conversa de comerciantes e nobres em todo o reino."
+ feast.7101.outro:0 "\n\nEm breve, a palavra chegará a todos os cantos do reino e cada nobre que valha o seu sal saberá que a minha magnificência é incomparável."

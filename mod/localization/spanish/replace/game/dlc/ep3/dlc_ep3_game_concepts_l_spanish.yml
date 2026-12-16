@@ -282,3 +282,5 @@
  game_concept_treasure_map_task_contract_possessive:0 "do Contrato de Mapa do Tesouro"
  game_concept_treasure_map_task_contracts:0 "Contratos de Mapa do Tesouro"
  game_concept_treasure_map_task_contracts_possessive:0 "dos Contratos de Mapa do Tesouro"
+ game_concept_officer_possessive:0 "Agente"
+ game_concept_officers_possessive:0 "Agentes"

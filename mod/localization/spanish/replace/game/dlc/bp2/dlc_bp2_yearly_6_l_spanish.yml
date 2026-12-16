@@ -553,3 +553,5 @@
  uniter_and_conqueror_modifier_desc:0 "Este líder visionário testou o valor de seu povo, até que a grandeza de seu destino compartilhado se tornou clara para todos."
  unprecedented_taxation_modifier:0 "Taxação Sem Precedentes"
  unprecedented_taxation_modifier_desc:0 "Impostos no estilo estrangeiro, severos além do imaginável anterior, financiam um desenvolvimento local muito ressentido."
+ bp2_yearly.6050.every_county_prosperity:0 "O nível [prosperity|E] em cada [county|E] de seus [domain|E] vai mudar em #positive_value +1#!"
+ bp2_yearly.6050.popular_opinion_modifier:0 "Cada não- [advanced_culture.GetName] [county|E] em seu [domain|E] recebe [GetModifier('unprecedented_taxation_modifier').GetNameWithTooltip]"

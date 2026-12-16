@@ -29,3 +29,5 @@
  scheme_loses_half_progress:0 "O [scheme|E] perde metade do seu progresso, mas permanece ativo"
  scheme_retains_progress:0 "O [scheme|E] mantém todo o progresso anterior"
  target_responds:0 "[target.GetTitledFirstName] responde à sua carta"
+ difficult_language_modifier:0 "Língua Difícil"
+ difficult_language_modifier_desc:0 "Esta linguagem está a revelar-se particularmente difícil de compreender."

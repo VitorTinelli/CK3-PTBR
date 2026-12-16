@@ -586,3 +586,6 @@
  wolf_hearted:0 "de coração de lobo"
  worthless:0 "sem valor"
  worthless_female:0 "$worthless$"
+ insult_noun_dumb_fool:0 "tolo"
+ insult_noun_dumb_cretin:0 "cretina"
+ insult_noun_dumb_imbecile:0 "imbecilo"

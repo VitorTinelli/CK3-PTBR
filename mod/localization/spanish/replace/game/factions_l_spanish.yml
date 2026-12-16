@@ -410,3 +410,8 @@
  republic_popular_faction_desc:0 "Um [faction|E] popular no [capital|E] que exige o [ruler|E] abordar as queixas do povo.\n\nEsta Facção ocorre quando um capital tem baixo [popular_opinion|E]. Enquanto o povo insatisfação não é tratada, eles continuarão a se tornar lentamente mais descontente, até que eles levantam o problema com o seu [liege|E].\n\nO resultado da Facção depende do nível atual de opinião popular. Quanto menor a opinião popular, mais grave o resultado para a régua.\n\nIsso pode ser resolvido quer aumentando a opinião popular do [county|E], ou aumentando [control|E] suficientemente alto ao ponto em que nega o progresso descontentante do parecer popular."
  FACTION_REPUBLIC_POPULAR_NAME:0 "$republic_popular_faction$"
  republic_popular_faction_short_effect_desc:0 "Exige que o governante se dirija às queixas do povo."
+ FACTION_REASON_POPULAR_OPINION:0 "Baixa [popular_opinion|E]: $VALUE|0+=$"
+ FACTION_REASON_HIGH_COUNTY_CONTROL:0 "Alto [county_control|E]: $VALUE|0+=$"
+ FACTION_REASON_STATIONED_GARRISON:0 "Estacionado [men_at_arms|E]: $VALUE|0+=$"
+ FACTION_DISCONTENT_LOW_CONTROL:0 "Baixa [county_control|E]: $VALUE|0-=$"
+ FACTION_DISCONTENT_HIGH_CONTROL:0 "Alto [county_control|E]: $VALUE|0-=$"

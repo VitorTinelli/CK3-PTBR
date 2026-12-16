@@ -43,3 +43,5 @@
  tgp_china_yearly.0030.desc_minister_of_personel:0 "[title_offerer.Custom2('AppropriateGreetingPositive', ROOT.Char)]\n\nÉ meu dever encontrar indivíduos talentosos como você e conduzi-los ao cargo."
  tgp_china_yearly.0030.t:0 "A Boa Palavra se Espalha"
  tgp_china_yearly_no_education_first:0 "#weak Você recebe este efeito porque não possui o traço Educação Confucionista.#!"
+ tgp_china_yearly.0005.e:0 "Toma isto e enterra o teu [parent.GetMotherFather], pobre criança."
+ tgp_china_yearly.0010.e:0 "Talvez possa aprender com estes poemas."

@@ -550,3 +550,5 @@
  war_speech_log_title:0 "Discurso Imperial Campeão da Guerra"
  weak_sow_discord_modifier:0 "Propaganda Sediciosa"
  weak_sow_discord_modifier_desc:0 "Textos rebeldes estão sendo lançados na agitação das ruas."
+ chariot_race_reward_high_popular_opinion_tt:0 "#weak Recompensas melhoradas por [popular_opinion|E] em [capital|E]"
+ chariot_race_reward_low_popular_opinion_tt:0 "#weak Recompensas prejudicadas por baixas [popular_opinion|E] em [capital|E]"

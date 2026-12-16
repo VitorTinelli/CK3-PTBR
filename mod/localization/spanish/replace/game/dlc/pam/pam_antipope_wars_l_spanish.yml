@@ -80,3 +80,4 @@
  pam_humiliation_cb_papabile_score_loss_attacker_tt:0 "[attacker.GetShortUINamePossessive|U] [papabile_score|E] para a sucessão papal diminui em #N -25#!"
  pam_humiliation_cb_papabile_score_loss_tt:0 "[defender.GetShortUINamePossessive|U] [papabile_score|E] para a sucessão papal diminui em #N -25#!"
  pam_romans_1_32_english:0 "Os que praticam tais coisas merecem a morte... contudo, não apenas as fazem, como também aplaudem os que as praticam."
+ custom_faith_rulers_challenge_hof:0 "Todos os [rulers|E] dos seus [faith|E]"

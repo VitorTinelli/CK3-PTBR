@@ -155,3 +155,4 @@
  modifier_hunt_resisted_advances_desc:0 "Este personagem resistiu ao canto de tentação da sereia."
  tgp_hunt_burnt_local_crops:0 "Culturas Locais Queimadas"
  tgp_hunt_burnt_local_crops_desc:0 "Este personagem queimou os campos dos camponeses locais ao tentar expulsar os animais."
+ hunt_success_chance.prosperity:0 "Alto [prosperity|E] em [ROOT.Activity.GetCurrentPhase.GetLocation.GetBaronyNameExplicitly]"

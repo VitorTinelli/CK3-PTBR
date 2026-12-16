@@ -56,3 +56,4 @@
  struggle_parameter_unlocks_secure_iberian_foothold_decision:0 "Desbloqueia a [decision|E] da [secure_iberian_foothold_decision|E]"
  struggle_parameter_unlocks_sell_minor_title_for_kings_and_higher:0 "Desbloqueia a [decision|E] [sell_titles_decision|E] para Reis e Imperadores"
  struggle_parameter_unlocks_truce_purchasing_interaction:0 "[characters|E] [Concept('struggle_involved', 'Envolvidos')|E] podem comprar [truces|E] um do outro"
+ struggle_parameter_completing_building_in_castle_gives_prosperity:0 "Completar edifícios em [castle_holdings|E] fornece [prosperity_growth|E]"

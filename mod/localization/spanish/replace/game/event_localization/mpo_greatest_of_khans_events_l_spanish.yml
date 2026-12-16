@@ -195,3 +195,5 @@
  war_declared_flavor_mpo_gok:0 "Toda a carne da terra não é para suas mandíbulas famintas. O mundo nunca será seu.\n\nTodos concordamos em negar-lhe poder, para derrubá-lo! Nunca antes você virou as costas ou mostrou a parte traseira do seu cavalo. E assim teremos guerra."
  war_declared_opening_mpo_gok:0 "[ROOT.War.GetActiveCB.GetDefender.GetTitledFirstNameNoTooltip], você cão babão,\n\n"
  will_become_greatest_of_khans_tt:0 "Se torna [GetTrait('greatest_of_khans').GetName( GetNullCharacter )]... e a subjugação do mundo começa"
+ gok_new_nomad_counties_lose_prosperity_tt:0 "Estes [counties|E] perdem todos os @prosperity_icon! [prosperity|E] níveis e @control_icon! [control|E]"
+ gok_other_counties_lose_prosperity_tt:0 "Todos os outros [counties|E] em seu [realm|E] perder alguns @prosperity_icon! [prosperity|E] níveis"

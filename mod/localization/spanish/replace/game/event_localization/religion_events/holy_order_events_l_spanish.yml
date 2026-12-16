@@ -156,3 +156,6 @@
  recently_joined_holy_order_desc:0 "[recipient.GetShortUIName] juntou-se à Ordem de [recipient.GetHerHis] nos últimos 5 anos"
  take_vows_improve_education_learning_tt:0 "O resultado de @skill_learning_icon![learning|E] [education|E] melhorará"
  take_vows_improve_education_stewardship_tt:0 "O resultado de @skill_stewardship_icon![stewardship|E] [education|E] melhorará"
+ holy_order.0203.b.tt:0 "O seu empréstimo a partir de [holy_order.GetName] será apagado"
+ custom.every_domain_military_monastic_order:0 "Cada [holy_order|E] em seu [domain|E]"
+ reduces_order_worldliness_tt:0 "#weak [holy_order_title.GetNamePossessive] ganhos anuais [worldliness|E] serão reduzidos#!"

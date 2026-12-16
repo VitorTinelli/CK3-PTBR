@@ -20,3 +20,5 @@
  house_power:0 "O poder dos [DYNASTY_HOUSE.GetName] é $COMPARATOR$ $NUM|0V$"
  is_dominant_family:0 "[DYNASTY_HOUSE.GetName] é uma família dominante"
  is_powerful_family:0 "[DYNASTY_HOUSE.GetName] é uma família poderosa"
+ HAS_DYNASTY_PRESTIGE_LEVEL_GLOBAL_TRIGGER:0 "[DYNASTY.GetBaseName] [dynasty|E] tem um [dynasty_prestige_level|E] $COMPARATOR$ [GetDynastyPrestigeLevelName( '(int32)$NUM|q$' )] ( $NUM|V0$ )"
+ NOT_HAS_DYNASTY_PRESTIGE_LEVEL_GLOBAL_TRIGGER:0 "[DYNASTY.GetBaseName] [dynasty|E] #bold não#! ter uma [dynasty_prestige_level|E] $COMPARATOR$ [GetDynastyPrestigeLevelName( '(int32)$NUM|q$' )] ($NUM|V0$)"

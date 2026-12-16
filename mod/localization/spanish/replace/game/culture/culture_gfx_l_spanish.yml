@@ -136,3 +136,6 @@
  western_clothing_gfx:0 "Europeu Continental"
  western_coa_gfx:0 "Europeu Continental"
  western_unit_gfx:0 "Europeu Continental"
+ sogdian_clothing_gfx:0 "Sogdiano"
+ italian_clothing_gfx:0 "Italiano"
+ culture_aesthetics_naming_house_always_first:0 "Nome da casa primeiro, sempre mostrado"

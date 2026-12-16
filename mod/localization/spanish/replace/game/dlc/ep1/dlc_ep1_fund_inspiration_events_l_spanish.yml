@@ -1039,3 +1039,7 @@
  inspiration_type_verb_study:0 "[ROOT.Char.Custom('InspirationStudyPresentFuture')]"
  inspiration_type_verb_weave:0 "[ROOT.Char.Custom('InspirationWeavePresentFuture')]"
  inspiration_type_verb_write:0 "[ROOT.Char.Custom('InspirationWritePresentFuture')]"
+ fund_inspiration.1001.c:0 "Uma excelente adição à coleção da empresa!"
+ fund_inspiration.1031.b:0 "Uma excelente adição à biblioteca da empresa!"
+ reforge_artifact_library_item_tt:0 "[THIS.Artifact.GetName] torna-se um #V $library_slot$#! [domicile_artifact|E]"
+ reforge_artifact_curio_tt:0 "[THIS.Artifact.GetName] torna-se um #V $curio$#! [domicile_artifact|E]"

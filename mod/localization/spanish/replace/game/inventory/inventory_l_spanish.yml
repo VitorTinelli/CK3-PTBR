@@ -293,3 +293,7 @@
  creature:0 "Criatura"
  creature_1:0 "$creature$"
  curio_2:0 "$curio$"
+ creatures_slot:0 "Criaturas"
+ books_slot:0 "Livros"
+ curiosities_slot:0 "Raridades"
+ CHARACTER_WITHOUT_ROYAL_COURT_COURT_ARTIFACT_TAB_court:0 "Desde [Character.GetShortUIName] [Character.LocalPlayerString( 'have', 'has' )] no [royal_court|e], [Character.GetShortUIName] [Character.LocalPlayerString( 'have', 'has' )] nenhum lugar para exibir estes [court_artifacts|e]."

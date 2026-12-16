@@ -22,3 +22,5 @@
  SCHEME_ACTIONS:0 "ações do esquema"
  UNCATEGORIZED_ACTIONS:0 "ações não categorizadas"
  VASSAL_ACTIONS:0 "ações de vassalos"
+ SITUATION_ACTIONS:0 "ações de situação"
+ ASSEMBLY_ACTIONS:0 "ações de montagem"

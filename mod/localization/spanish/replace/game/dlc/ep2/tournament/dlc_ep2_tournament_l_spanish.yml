@@ -780,3 +780,7 @@
  win_contest_intent:0 "Triunfo"
  win_contest_intent_desc:0 "Vencer as competições neste [GetActivityType( 'activity_tournament' ).GetName], a qualquer custo. Isso frequentemente leva a recompensas aumentadas de [progress_to_victory|E] e opções e eventos especiais."
  ACTIVITY_GUEST_MERCHANT:0 "[ROOT.Char.GetSheHe|U] é um [merchant|E]: $VALUE|=+0$"
+ activity_tournament_province_desc_prosperity_great:0 "#P +++ Prosperidade do Condado#!"
+ activity_tournament_province_desc_prosperity_good:0 "Prosperidade do Condado de #P ++#!"
+ activity_tournament_province_desc_prosperity_ok:0 "#P + Prosperidade do condado#!"
+ activity_tournament_province_desc_prosperity_bad:0 "#N - Prosperidade do Condado#!"

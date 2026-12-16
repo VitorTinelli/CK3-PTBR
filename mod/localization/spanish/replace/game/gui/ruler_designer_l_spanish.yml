@@ -427,3 +427,8 @@
  RULER_DESIGNER_OPEN_REPUBLIC:0 "[LobbyHelperWindow.GetTryStartLandlessDesigningDesc( Character.Self, 'republic' )]"
  RULER_DESIGNER_OPEN_REPUBLIC_TT:0 "#T Crie família Patrícia#!\nJogue como um [patrician|E] em [Character.GetPrimaryTitle.GetDefinitiveNameNoTooltip]"
  RULER_DESIGNER_CANT_DESIGN_REPUBLIC_TT:0 ""
+ RULER_DESIGNER_LOBBY_CREATE_LABEL:0 "Criar"
+ RULER_DESIGNER_OPEN_LANDLESS_NOBLE_FAMILY_HEADING:0 "#T Crie uma família nobre#!"
+ RULER_DESIGNER_OPEN_LANDLESS_NOBLE_FAMILY_DESC:0 "Jogar como um [noble_family|E] [vassal|E] de [CHARACTER.GetNameNoTooltip]"
+ RULER_DESIGNER_MANOR_LOCATION:0 "#low Localização da mansão:#! [LobbyView.GetSelectedPlayable.GetCharacter.GetCapitalLocation.GetNameNoTooltip]"
+ RULER_DESIGNER_COMPANY_LOCATION:0 "#low [SelectLocalization( IsLandlessMerchant( LobbyView.GetSelectedPlayable.GetCharacter ), 'merchant_domicile_name', 'republic_domicile_name' )] Localização:#! [LobbyView.GetSelectedPlayable.GetCharacter.GetCapitalLocation.GetNameNoTooltip]"

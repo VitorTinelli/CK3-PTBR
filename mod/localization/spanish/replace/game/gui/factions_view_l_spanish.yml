@@ -99,3 +99,4 @@
  create_claimant_faction_against:0 "Criar Facção de Reivindicante"
  factions_tab_my_factions:0 "$FACTIONS_WINDOW_MY_FACTIONS$"
  factions_tab_targeting_factions:0 "$FACTIONS_WINDOW_TARGETING_FACTIONS$"
+ FACTIONS_WINDOW_POPULAR_OPINION_TOOLTIP:0 "#T Opinião popular em [FactionCountyMember.GetMember.GetName]:#!\n[FactionCountyMember.GetOpinionDescription]"

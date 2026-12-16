@@ -235,3 +235,5 @@
  CHARACTER_VIEW_TRADE_POST_LIMIT:0 "[trade_post_limit|E]: [Character.GetMaxTradePosts|V]"
  CHARACTER_VIEW_TRADE_POST_BASE_LIMIT:0 "Base: #P $VALUE$#!"
  CHARACTER_VIEW_TRADE_POST_OVER_LIMIT_HEADER:0 "@warning_icon! #WARNING #EMP Acima de [trade_post_limit|E]. Considere desmontar alguns [trade_posts|E] para evitar penalidades.#!#!\nEfeitos por [trade_post|E] acima do limite:"
+ CV_THEOCRACY_LEASED_HOLDINGS:0 "[Character.GetNumTitlesFromTheocraticLease] Templos sob [Character.GetFaith.GetTheocracyLeaseContractType.GetName] [lease_contract|E]"
+ CV_THEOCRACY_BALANCE_ENTRY:0 "[lessee|E] [taxes|E] Saldo"

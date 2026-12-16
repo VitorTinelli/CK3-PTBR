@@ -24,3 +24,4 @@
  praise_the_gods_intent:0 "Honrar o Divino"
  praise_the_gods_intent_desc:0 "Transforme a celebração comunitária em adoração, buscando conhecimento religioso, discernimento espiritual e comunhão durante todo o banquete."
  praise_the_gods_intent_not_valid_desc:0 "Você não segue mais pessoalmente a [GetTenetType('tenet_ritual_celebrations').GetName( GetPlayer.GetRite )] [tenet|E]"
+ pam_challenged_hof_opinion:0 "Chefe da Fé Deposto"

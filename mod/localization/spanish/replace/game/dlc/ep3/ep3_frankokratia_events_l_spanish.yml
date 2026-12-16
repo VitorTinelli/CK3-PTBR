@@ -300,3 +300,5 @@
  set_byz_state_faith_to_catholic_tooltip:0 "[byz_claimant.GetShortUIName] mudará a [faith|E] de Estado [byz_emperor.GetPrimaryTitle.GetAdjective] para o [byz_claimant_champion.GetFaith.GetName]"
  swap_latin_for_byz_titles_tt:0 "Todos os [titles|E] [de_jure|E] [GetTitleByKey('e_latin_empire').GetAdjective] serão devolvidos a [GetTitleByKey('e_byzantium').GetName]"
  will_give_byz_lands_tooltip:0 "Se [byz_emperor.GetShortUIName] não tiver ouro suficiente @gold_icon![gold|E], [financier.GetShortUIName] ganhará um [title|E] de [byz_emperor.GetPrimaryTitle.GetNameNoTier]"
+ franko_prosperity_past_tooltip:0 "O nível [prosperity|E] mudou em #N -5#!"
+ greek_anarchy_prosperity_loss_cb:0 "Cada tomada [county|E] perde #N [EmptyScope.ScriptValue('greek_anarchy_prosperity_value')]#! [prosperity_growth|E]"

@@ -131,3 +131,4 @@
  writing_history_perk_adventurer_name:0 "Gravitas"
  you_will_gain_prestige_and_piety_tt:0 "[actor.GetShortUIName|U] ganhará [prestige_i][prestige|E] e [piety_i][piety|E] com base na [rank|E] de [recipient.GetShortUINamePossessive]"
  zealous_proselytizer_perk_adventurer_name:0 "Proselitismo Zeloso"
+ enduring_hardships_perk_adventurer_name:0 "Campo Fortificado"

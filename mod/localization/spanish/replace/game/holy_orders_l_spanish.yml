@@ -381,3 +381,4 @@
  other_faith_neighbor_created_holy_order_message:0 "[holy_order_creator.GetShortUIName] fundou a [new_holy_order.GetTitle.GetName]!"
  someone_created_holy_order_message:0 "A [new_holy_order.GetTitle.GetName] foi estabelecida em [barony.GetNameNoTier] por [holy_order_creator.GetShortUIName]"
  someone_created_monastic_holy_order_message:0 "[new_holy_order.GetTitle.GetName|U] foi estabelecida em [barony.GetNameNoTier] por [holy_order_creator.GetShortUIName]"
+ holy_order_poor_clares:0 "Pobre Clares"

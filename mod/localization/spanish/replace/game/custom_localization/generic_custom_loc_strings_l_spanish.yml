@@ -157,3 +157,7 @@
  woman_indef:0 "uma mulher"
  women:0 "mulheres"
  women_and_men:0 "mulheres e homens"
+ generic_hostess:0 "anfitriã"
+ generic_host:0 "máquina"
+ generic_hostess_possessive:0 "de anfitriã"
+ generic_host_possessive:0 "de máquina"

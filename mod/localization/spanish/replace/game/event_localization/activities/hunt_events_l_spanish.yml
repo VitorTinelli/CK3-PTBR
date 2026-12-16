@@ -1764,3 +1764,4 @@
  tgp_hunt.0010.desc_fallback:0 "Enquanto descansava no acampamento, um companheiro caçador, [target_character.GetFirstName], correu para me informar que um(a) [activity.Custom('GetAnimalType')] foi avistado a leste. $tgp_hunt.0010.desc_common$"
  tgp_hunt.0010.desc_master_of_the_hunt:0 "Enquanto descansava no acampamento, meu mestre da caça correu para me informar que um(a) [activity.Custom('GetAnimalType')] foi avistado a leste. $tgp_hunt.0010.desc_common$"
  tgp_hunt.0010.t:0 "Grou-de-Coroa-Vermelha"
+ hunt_legendary_escaped_log_entry:0 "[CHARACTER.GetShortUIName|U] deixar a besta escapar"

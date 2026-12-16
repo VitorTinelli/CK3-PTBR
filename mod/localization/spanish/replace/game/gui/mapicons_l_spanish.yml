@@ -54,3 +54,4 @@
  MAP_ICON_TRADE_POST_TT:0 "#T Entreposto comercial#!\nLocalizado em [Province.GetName]\nDe propriedade de [Title.GetName]\n\n#I;P Clique para ver#!"
  MAP_ICON_TRADE_MARKET_TRADE_POSTS:0 "Entrepostos comerciais no mercado: [TradeMarketIcon.GetCurrentTradePostCount] / [TradeMarketIcon.GetMaximumTradePostCount]"
  REALM_FLAG_SAME_CONFEDERATION:0 "#T MESMA Confederação#!\n[Character.GetConfederation.GetName]"
+ REALM_FLAG_SAME_BLOC:0 "#T Mesmo Bloco#!\n[Character.GetConfederation.GetName]"

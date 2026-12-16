@@ -189,3 +189,7 @@
  TT_REINFORCING_MAA_YES_TITLE:0 "#T Reforçar [men_at_arms|E]#!"
  UPGRADE_HORDE_REGIMENT_LABEL:0 "Melhorar Regimento da Horda"
  UPGRADE_HORDE_TOOLTIP:0 "#T Melhorar um [regiment|E] da Horda#!\n#weak Você pagará [gold|E] para converter sua [horde|E] em [men_at_arms|E]#!"
+ MV_MERCENARY_HIRED_COUNT:0 "#T  [mercenaries|E] Contratado: $VALUE|V0$/$LIMIT|V0$#!"
+ MV_MERCENARY_COMPANY_COUNT:0 "Empresas Mercenárias: $VALUE|V0$"
+ MV_MERCENARY_HIREABLE_RULER_COUNT:0 "Mercenários especiais: $VALUE|V0$"
+ MV_MERCENARY_COMPANY_LIMIT:0 "#T Limite Mercenário: $VALUE|V0$#!"

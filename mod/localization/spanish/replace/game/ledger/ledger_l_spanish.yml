@@ -58,3 +58,5 @@
  rites_tab_ledger:0 "$game_concept_rites$"
  strong_name:0 "$characters_name$"
  titles_name:0 "#T Títulos#!"
+ TT_AVG_PROSPERITY:0 "Média [prosperity|e] na [realm|e]"
+ LEDGER_PROSPERITY_MONTHLY_CHANGE:0 "Variação mensal: [County.GetProsperityRate|+=]"

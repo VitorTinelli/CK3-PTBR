@@ -46,3 +46,4 @@
  tenet_pure_land_desc:0 "Aqui em #EMP paścima-kāla#! — a Era Degenerada do Dharma — riquezas, estudos ou nascimento elevado não oferecem consolo. Apenas verdadeiros devotos dos preceitos do Buda podem encontrar renascimento na Terra Pura."
  tenet_pure_land_name:0 "Renascimento Justo"
  tenet_sohei_name:0 "Sōhei"
+ doctrine_parameter_no_mind_tea:0 "A linha de [building|E] [GetBuildingType('religious_school_1').GetName] ganha uma [building_need|E] de [GetTradeGoodType('trade_good_tea').GetNameWithIcon]. Satisfazer essa necessidade aumenta a @popular_opinion_icon![popular_opinion|E]"

@@ -274,3 +274,6 @@
  sea_zeeland:0 "Costa da Zelândia"
  sea_zeeland_delta:0 "Delta Zelândia"
  sea_zuiderzee:0 "Zuiderzee"
+ river_weser:0 "Rio Weser"
+ river_oder:0 "Rio Oder"
+ river_oder_lagoon:0 "Lagoa de Szczecin"

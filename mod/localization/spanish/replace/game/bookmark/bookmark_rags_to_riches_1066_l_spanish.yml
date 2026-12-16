@@ -99,3 +99,6 @@
  start_raiktor_conquest_war:0 "Você inicia uma [war|E] contra [byz_emperor.GetShortUIName] para conquistar os [counties|E] de [GetTitleByKey('c_dyrrachion').GetNameNoTier], [GetTitleByKey('c_avlonas').GetNameNoTier] e [GetTitleByKey('c_buthrotum').GetNameNoTier] para [raiktor.GetShortUIName], que se tornará seu [vassal|E]"
  start_raiktor_war:0 "Você inicia uma [war|E] contra [byz_emperor.GetShortUIName] para [Concept('claim', 'reivindicar')|E] [GetTitleByKey('e_byzantium').GetNameNoTier] para [raiktor.GetShortUIName] e o [GetTitleByKey('k_epirus').GetName] para você mesmo"
  you_gain_epirus:0 "O [GetTitleByKey('k_epirus').GetName] e todos os [titles|E] dentro dele são tomados por [attacker.GetShortUIName|U]"
+ bookmark_rags_to_riches_new_adventurer:0 "Personagem Personalizado"
+ bookmark_rags_to_riches_new_adventurer_subheading:0 "Aventureiro Sem Terra"
+ bookmark_rags_to_riches_new_adventurer_desc:0 "[adventurer_i] #V #font:TitleFont #size:15 Lendas de Crusader Kings III#!#!#!\n\nNem toda grande história começa com um título.\n\nCrie seu próprio aventureiro, escolha sua fé e parta ao encontro do seu destino.\n\n#bold Siga em frente e conquiste seu lugar no mundo.\nQuem parte do nada pode chegar a qualquer lugar.#!"

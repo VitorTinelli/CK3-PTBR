@@ -166,3 +166,7 @@
  warfare_tutor_desc:0 "Ao ajudar alguém a estudar guerra, este personagem aprendeu algo sobre o assunto também."
  task_republic_trade_logistics_modifier:0 "Logística do Comércio"
  task_republic_market_oversight_modifier:0 "Supervisão de Mercado"
+ steward_redoubled_prosperity_modifier:0 "Prosperidade redobrada"
+ steward_redoubled_prosperity_modifier_desc:0 "Todos os lucros da prosperidade deste condado estão a voltar a financiar a sua prosperidade."
+ steward_accept_culture_reduced_prosperity_spread_modifier:0 "Tradições arcaicas"
+ steward_accept_culture_increased_prosperity_spread_modifier:0 "Curiosidade Cultural"

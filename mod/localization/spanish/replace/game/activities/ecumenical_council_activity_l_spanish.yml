@@ -104,3 +104,6 @@
  spiritual_intent_desc:0 "Busque a bênção do anfitrião por [spiritual_fulfillment|E] em meio ao debate, embora outros disputem o mesmo favor."
  spiritual_intent_host:0 "Liderar em Oração"
  spiritual_intent_host_desc:0 "Conceda sua bênção aos peticionários e aprofunde sua própria [spiritual_fulfillment|E] por meio da liderança em oração do concílio."
+ ecumenical_council_host_rite_drops_tenet_tt:0 "[host.GetRite.GetName] gotas [ec_host_rite_dropped_tenet.GetName( host.GetRite )|V] como $faith_tenet_status_core_name$"
+ ecumenical_council_host_rite_adopts_tenet_tt:0 "[host.GetRite.GetName] também adota [ec_host_rite_new_tenet.GetName( host.GetRite )|V] como $faith_tenet_status_core_name$"
+ ecumenical_council_host_rite_adopts_doctrine_tt:0 "[host.GetRite.GetName] também adota [ec_proposal_doctrine.GetDescriptiveName( host.GetFaith )]"

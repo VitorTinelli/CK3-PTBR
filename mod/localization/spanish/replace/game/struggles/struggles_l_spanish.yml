@@ -180,3 +180,8 @@
  struggle_persia_phase_stabilisation_desc:0 "$game_concept_struggle_persia_phase_stabilisation_desc$"
  struggle_persia_phase_unrest:0 "$game_concept_struggle_persia_phase_unrest$"
  struggle_persia_phase_unrest_desc:0 "$game_concept_struggle_persia_phase_unrest_desc$"
+ PREVIEW_PHASE:0 "Fase de visualização"
+ POTENTIAL_PHASES_HEADER:0 "Fases Potenciais"
+ ALIGNMENT_STATUS:0 "Estado de Alinhamento"
+ RELATED_ACTIONS_SITUATION:0 "Ações Disponíveis"
+ SITUATION_INTERACTION_BUTTON:0 "#T Mostrar Interações de Situação#!"

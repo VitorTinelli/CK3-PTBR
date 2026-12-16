@@ -199,3 +199,7 @@
  warning_effects_concept:0 "[natural_disaster|E]"
  yangtze_river_region:0 "$river_yangtze$"
  yellow_river_region:0 "$river_yellow$"
+ great_project_contribution_total_prosperity_factor:0 "De [prosperity|E] em [counties|E] afetados"
+ great_project_contribution_cost_innovation_prosperity_02:0 "#weak Melhorado devido a $innovation_prosperity_02$#!"
+ great_project_contribution_cost_innovation_prosperity_01:0 "#weak Melhorado devido a $innovation_prosperity_01$#!"
+ great_project_contribution_cost_innovation_prosperity_03:0 "#weak Melhorado devido a $innovation_prosperity_03$#!"

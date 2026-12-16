@@ -253,3 +253,4 @@
  catalyst_the_christian_church_victory_enforced_desc:0 "[clergy|E] declara uma [war|E] entre [christian|E] [rulers|E] como vencida"
  catalyst_the_christian_church_white_peace_enforced:0 "$catalyst_the_christian_church_white_peace_enforced_desc$"
  catalyst_the_christian_church_white_peace_enforced_desc:0 "[clergy|E] impõe uma [white_peace|E] entre [christian|E] [rulers|E]"
+ catalyst_challenge_hof_replaced_desc:0 "Um [antipope|E] ou seu patrocinador é vitorioso em um #V $pam_challenge_hof_cb$#! [war|E]"

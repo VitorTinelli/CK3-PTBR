@@ -110,3 +110,7 @@
  merchant_company_law_artisan_modifier:0 "$sanctioned_loopholes_perk_merchant_name$"
  merchant_company_law_creditor_modifier:0 "$sanctioned_loopholes_perk_merchant_name$"
  merchant_company_law_caravaneer_modifier:0 "$sanctioned_loopholes_perk_merchant_name$"
+ public_credit_perk_modifier:0 "Crédito Público"
+ company_ledger_perk_modifier:0 "Livro-caixa da Companhia"
+ local_inspection_perk_modifier:0 "Inspeção"
+ local_inspection_perk_modifier_desc:0 "O governante deste condado recentemente realizou uma atividade aqui, deixando para trás um ar de responsabilidade que melhora ligeiramente a cobrança de impostos e boa vontade local."

@@ -192,3 +192,4 @@
  severed_head_vassalization_tt:0 "[offer_vassalization|E] de [headless_heir.GetShortUINamePossessive|U] $ep3_laamps.0010.connector$ #high $demand_tributary_interaction$#! Aceitação de [executioner.GetShortUIName]: #P +200#! por #high 20 anos#!"
  warriors_head_artifact:0 "Cabeça Venerada de [beheaded_warrior.GetTitledFirstNamePossessiveNoTooltip|U]"
  warriors_head_artifact_desc:0 "A cabeça cortada do valente [ROOT.Char.Custom('KnightCultureNoTooltip')|l] [beheaded_warrior.GetFirstName], que caiu lutando contra o exército de [beheaded_warrior_foe.GetNamePossessive] em [beheaded_warrior_location.GetName]. Tratada com reverência pelos guerreiros, apesar de seu fétido odor."
+ attackers_counties_lose_prosperity:0 "Tirado [counties|E] perde @prosperity_icon! [prosperity|E]"

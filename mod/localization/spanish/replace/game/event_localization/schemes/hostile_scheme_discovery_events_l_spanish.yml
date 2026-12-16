@@ -58,3 +58,7 @@
  hostile_scheme_discovery.4001.opening:0 "Meu plano contra m[Select_CString( target.IsFemale, 'inha', 'eu' )] [ROOT.Char.Custom2('RelationToMe', SCOPE.sC('target'))], [target.GetTitledFirstName], foi descoberto!"
  hostile_scheme_discovery.4001.t:0 "Esquema Descoberto!"
  hostile_scheme_discovery.4002.opening:0 "Meu esquema para ver m[Select_CString( target.IsFemale, 'inha', 'eu' )] [ROOT.Char.Custom2('RelationToMe', SCOPE.sC('target'))] mort[Select_CString( target.IsFemale, 'a', 'o' )] foi descoberto! Agora todos sabem do meu plano de matar [target.GetTitledFirstName]."
+ hostile_scheme_discovery.1002.smuggle_goods:0 "que é conspirar para contrabandear mercadorias passadas"
+ hostile_scheme_discovery.2001.smuggle_goods:0 "Alguém está a tentar passar por coisas clandestinas."
+ hostile_scheme_discovery.3003.smuggle_goods:0 "Contrabandear mercadorias em [scheme.GetTaskContract.MakeScope.Var('task_contract_market').TradeMarket.GetName|l]!"
+ hostile_scheme_discovery.3003.gg_claim_leadership:0 "para substituir [target.GetHerHim] como líder do [target.Custom('GetGuelphsGhibellines')]!"
