@@ -1,0 +1,5 @@
+﻿l_english:
+ GAIN_FROM_ALL_HOSTAGES:0 "Dos [hostages|E]"
+ hostage_level_0:0 "Refém Insignificante"
+ hostage_level_1:0 "Refém Comum"
+ hostage_level_2:0 "Refém Valioso"

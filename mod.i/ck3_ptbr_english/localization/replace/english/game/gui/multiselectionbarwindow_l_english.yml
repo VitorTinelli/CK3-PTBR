@@ -1,0 +1,6 @@
+﻿l_english:
+ MULTI_SELECTION_FLEET_HEADER:0 "#T Frota!#"
+ MULTI_SELECTION_LEFT_CLICK:0 "#I Clique para visualizar!#"
+ MULTI_SELECTION_LEFT_CLICK_SHOWN:0 "#I Clique para ir até a localização!#"
+ MULTI_SELECTION_RIGHT_CLICK:0 "#I Clique com o botão direito para ir até a localização!#"
+ MULTI_SELECTION_SHIFT_CONTROL:0 "#I Shift-clique para desmarcar\nCtrl-clique para selecionar somente este!#"

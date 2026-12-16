@@ -1,0 +1,8 @@
+﻿l_english:
+ DECISIONS_VIEW_APPROVAL:0 "Aprovação da Assembleia"
+ DECISIONS_VIEW_APPROVAL_REQUIREMENT:0 "Homologação requerida: [DecisionDetailView.GetApprovalThreshold|V0] #weak ( [DecisionDetailView.GetApprovalThresholdPercent|1] %)#!"
+ DECISIONS_VIEW_SHOW_ASSEMBLY:0 "#T Mostrar Assembléia#!"
+ DECISIONS_VIEW_APPROVALS:0 "#P Homologação"
+ DECISIONS_VIEW_DISAPPROVALS:0 "#N Rejeições"
+ DECISIONS_VIEW_APPROVAL_DESC:0 "Aprovação"
+ DECISIONS_VIEW_OTHER_PLAYER_DESC:0 "Aprova incondicionalmente"

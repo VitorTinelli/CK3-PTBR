@@ -1,0 +1,2 @@
+﻿l_english:
+ set_ruler_objective_decision_global:0 "#S $DECISION_NAME$#! foi definido como Objetivo de Governante de [Character.GetShortUIName]"
