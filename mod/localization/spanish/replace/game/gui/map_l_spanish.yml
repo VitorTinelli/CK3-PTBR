@@ -264,3 +264,7 @@
  LANDLESS_RULER_FILTER_GOVERNMENT_TOOLTIP:0 "Mostrar governantes sem terra com o #V #bold [GovernmentType.GetName]#!#! governo [AccessLandlessRulerFilterWindow.GetFoldedGovernmentsDesc( GovernmentType.Self )]"
  LANDLESS_RULER_NO_FILTER_TOOLTIP:0 "Mostrem a todos os governantes sem terra"
  LANDLESS_RULER_FILTER_ALSO_INCLUDES:0 "#weak Também abrange:#!\n"
+ PROSPERITY_MAP_MODE_TOOLTIP:0 "#T $game_concept_prosperity$: [ROOT.Province.GetCounty.GetProsperityLevel|V]/100#!\n[ROOT.Province.GetCounty.GetTitle.GetNameNoTooltip]"
+ SETTLEMENT_SIZE_MAPMODE_TOOLTIP:0 "[ROOT.Province.GetProvinceSizeMapModeTooltip]"
+ county_capital_holdings_MAP_MODE_TOOLTIP_CLICK_TO_SELECT:0 "\n$CLICK_TO_SELECT$"
+ DEJURE_COUNTIES_MAPMODE_TOOLTIP:0 "#T [ROOT.Province.GetTitle.GetDeJureLiegeOfTier('county').GetNameNoTooltip|U]#!"

@@ -74,3 +74,5 @@
  VOTING_SESSION_RESULT_APPROVED:0 "#P Aprovado#!"
  VOTING_SESSION_RESULT_REJECTED:0 "#N Rejeitado#!"
  VOTING_SESSION_RESULT_UNDECIDED:0 "#high#!"
+ LAW_CHANGE_WINDOW_ASSEMBLY_APPROVE_LABEL:0 "[SelectLocalization( LawChangeWindow.IsProposer( Character.Self ), 'LAW_CHANGE_WINDOW_ASSEMBLY_PROPOSER', 'LAW_CHANGE_WINDOW_ASSEMBLY_APPROVE' )]"
+ LAW_CHANGE_WINDOW_ASSEMBLY_REJECT_LABEL:0 "[SelectLocalization( LawChangeWindow.IsProposer( Character.Self ), 'LAW_CHANGE_WINDOW_ASSEMBLY_PROPOSER', SelectLocalization( Or( LawChangeWindow.HasVotedReject( Character.Self ), LawChangeWindow.WouldVoteReject( Character.Self ) ), 'LAW_CHANGE_WINDOW_ASSEMBLY_OPPOSE', 'LAW_CHANGE_WINDOW_ASSEMBLY_UNDECIDED' ) )]"

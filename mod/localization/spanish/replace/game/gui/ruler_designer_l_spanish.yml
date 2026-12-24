@@ -432,3 +432,5 @@
  RULER_DESIGNER_OPEN_LANDLESS_NOBLE_FAMILY_DESC:0 "Jogar como um [noble_family|E] [vassal|E] de [CHARACTER.GetNameNoTooltip]"
  RULER_DESIGNER_MANOR_LOCATION:0 "#low Localização da mansão:#! [LobbyView.GetSelectedPlayable.GetCharacter.GetCapitalLocation.GetNameNoTooltip]"
  RULER_DESIGNER_COMPANY_LOCATION:0 "#low [SelectLocalization( IsLandlessMerchant( LobbyView.GetSelectedPlayable.GetCharacter ), 'merchant_domicile_name', 'republic_domicile_name' )] Localização:#! [LobbyView.GetSelectedPlayable.GetCharacter.GetCapitalLocation.GetNameNoTooltip]"
+ CANNOT_OVERWRITE_BEING_USED_IN_RULER_DESIGNER:0 "$NAME$ está usando este personagem como base para criar outro no Criador de Governantes."
+ CANNOT_START_CLIENTS_RULER_DESIGNING_NEW_CHARACTER:0 "$NAME$ está usando [CHARACTER.GetUINameNoTooltip] como base para criar outro personagem no Criador de Governantes."

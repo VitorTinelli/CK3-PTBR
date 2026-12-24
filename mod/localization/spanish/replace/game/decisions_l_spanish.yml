@@ -1796,3 +1796,7 @@
  visit_genizah_decision_confirm:0 "Que pedaços esperam?"
  visit_genizah_tooltip:0 "Você pode perder [stress|E], ganhar [piety|E], ou melhorar o seu [skills|E]"
  genizah_GLOSS:0 "Uma #bold genizá#! é um depósito da sinagoga onde se guardam documentos descartados que trazem um dos nomes de Deus. Assim se evita profanar o nome divino ao destruir esses papéis.\n\nO nome de Deus aparece em todo tipo de escrito, de cartas particulares a proclamações públicas. Por isso, a genizá é um rico acervo da história local."
+ establish_italo_norman_culture_decision_desc:0 "$establish_norman_culture_decision_desc$"
+ establish_norse_gael_culture_decision_desc:0 "$establish_norman_culture_decision_desc$"
+ establish_novgorodian_culture_decision_desc:0 "$establish_norman_culture_decision_desc$"
+ DECISION_VASSAL_DISAPPROVAL:0 "[SelectLocalization( GetPlayer.GetGovernment.UsesAssembly, 'DECISION_ASSEMBLY_MEMBER', 'DECISION_POWERFUL_VASSAL' )]"

@@ -144,3 +144,5 @@
  petition_liege_prosperity_desc:0 "Pedido [ROOT.Char.GetLiege.GetTitledFirstName] transferir uma fração de [ROOT.Char.GetLiege.GetHerHis] [capital|E] população para o seu próprio"
  petition_liege_prosperity_tt:0 "#X O seu [capital|E] já tem mais de 66% [prosperity|E] do que o seu [liege|E]#!"
  petition_liege_decision_effects_prosperity:0 "[THIS.Char.GetLiege.GetSheHe|U] pode transferir alguns [THIS.Char.GetLiege.GetHerHis] [capital|E] [prosperity|E] para o seu próprio"
+ petition_liege_popular_opinion_tooltip:0 "$petition_liege_decision_second_tooltip$"
+ petition_liege_prosperity_tooltip:0 "$petition_liege_decision_second_tooltip$"

@@ -47,3 +47,4 @@
  tenet_temporal_condemnation_crime:0 "Condenação Temporal"
  unpledged_from_ghw_opinion:0 "Renunciou à Promessa"
  zoroastrianism_religion_opinion:0 "Opinião de $zoroastrianism_religion_adherent$"
+ rf_sinitic_opinion:0 "Opinião de [GetReligionFamily('rf_sinitic').GetName]"

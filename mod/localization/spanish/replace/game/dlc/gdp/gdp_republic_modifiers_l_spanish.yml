@@ -242,3 +242,8 @@
  gdp_republic_civic_works_school_modifier_desc:0 "Este condado recebeu fundos consideráveis para a construção de escolas públicas."
  gdp_republic_civic_works_school_character_modifier:0 "Padroeiro da escola"
  gdp_republic_civic_works_school_character_modifier_desc:0 "Este personagem financiou a construção de escolas na capital, proporcionando aos jovens educação e aprendizagem.\n[patrician_rating|E]: [EmptyScope.ScriptValue( 'gdp_civic_works_patrician_rating_bonus_value' )|0=+]"
+ gdp_patrician_privileges_modifier_desc:0 "Este personagem recebeu privilégios especiais da república que lhe permitem influenciar os assuntos da cidade.\n[patrician_rating|E]: [EmptyScope.ScriptValue('gdp_patrician_privileges_patrician_rating_bonus_value')|0=+]"
+ gdp_venetian_supremacy_modifier_desc:0 "Uma grande república que domina o Mediterrâneo oriental governa este condado.\n[league_cohesion|E] mensal quando este condado é a [capital|E]: [EmptyScope.ScriptValue('gdp_venetian_supremacy_cohesion_bonus_value')|2=+]"
+ gdp_patrician_privileges_modifier:0 "Privilégios patrícios"
+ gdp_venetian_supremacy_modifier:0 "Supremacia veneziana"
+ gdp_venetian_supremacy_modifier_tt:0 "[GetModifier('gdp_venetian_supremacy_modifier').GetNameWithTooltip]"

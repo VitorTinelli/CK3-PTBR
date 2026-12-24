@@ -1,0 +1,4 @@
+﻿l_spanish:
+ easteregg_event.0003.t:0 "Em casa, enfim"
+ easteregg_event.0003.desc:0 "Depois de anos de andanças e de um período em correntes que prefiro esquecer, finalmente voltei a [GetTitleByKey('b_breda').GetNameNoTier].\n\nApós ouvir a calorosa recomendação de [ROOT.Char.GetLiege.GetTitledFirstName], o povo de [GetTitleByKey('b_breda').GetNameNoTier] se pronunciou. Escolheram-me para governar a cidade. Enfim, estou em casa!"
+ easteregg_event.0003.a:0 "Hora de comemorar!"

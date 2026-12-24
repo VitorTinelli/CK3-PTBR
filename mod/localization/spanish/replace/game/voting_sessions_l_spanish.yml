@@ -1,3 +1,7 @@
 ﻿l_spanish:
  voting_session_concluded_title:0 "Sessão de votação encerrada"
  VOTING_SESSION_ALREADY_ONGOING_FOR_REALM:0 "#X @warning_icon! O domínio de [CHARACTER.GetName] já tem uma sessão de votação em andamento#!"
+ voting_session_concluded_desc:0 "A assembleia aprovou [LAW.GetName] como a nova [law|E] de [LAW.GetLawGroup.GetName]."
+ voting_session_rejected_msg_desc:0 "A assembleia rejeitou [new_law.GetName].\n[current_law.GetName] continua sendo a [law|E] de [current_law.GetLawGroup.GetName] em vigor."
+ voting_session_passed_msg_title:0 "Votação aprovada"
+ voting_session_rejected_msg_title:0 "Votação rejeitada"

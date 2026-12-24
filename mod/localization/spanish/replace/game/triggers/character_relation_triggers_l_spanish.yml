@@ -88,3 +88,5 @@
  has_relation_external_ruler_puppet_global:0 "É seu [external_ruler_puppet|E]"
  has_relation_external_ruler_puppet_global_not:0 "É seu [external_ruler_puppet|E]"
  num_of_relation_bully_trigger:0 "Número de [bullies|E] é $COMPARATOR$ $NUM|V0$"
+ HAS_RELATION_CREDITOR_WITH_TARGET:0 "[TARGET_CHARACTER.GetShortUIName|U] [CharAreIs(TARGET_CHARACTER)] [CHARACTER.GetShortUINamePossessive] [creditor|E]"
+ HAS_RELATION_DEBTOR_WITH_TARGET:0 "[TARGET_CHARACTER.GetShortUIName|U] [CharAreIs(TARGET_CHARACTER)] [CHARACTER.GetShortUINamePossessive] [debtor|E]"

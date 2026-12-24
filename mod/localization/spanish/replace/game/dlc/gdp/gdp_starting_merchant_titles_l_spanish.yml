@@ -2967,3 +2967,7 @@
  c_merchant_ivans_hundred_article:0 "os "
  c_merchant_karimi:0 "Mercadores Kārimī"
  c_merchant_karimi_article:0 "os "
+ c_merchant_starting_allansson_kirkwall_article:0 "$DEFAULT_TITLE_NAME_ARTICLE$"
+ c_merchant_starting_collinder_skane:0 "$dynn_collinder$ $c_merchant_suffix$"
+ c_merchant_starting_collinder_skane_article:0 "$DEFAULT_TITLE_NAME_ARTICLE$"
+ c_merchant_starting_allansson_kirkwall:0 "$c_merchant_suffix$ de $dynn_Allansson$"

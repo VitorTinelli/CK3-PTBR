@@ -10,3 +10,6 @@
  DECISIONS_VIEW_DISAPPROVALS:0 "#N Rejeições"
  DECISIONS_VIEW_APPROVAL_DESC:0 "Aprovação"
  DECISIONS_VIEW_OTHER_PLAYER_DESC:0 "Aprova incondicionalmente"
+ DECISIONS_VIEW_LOCAL_PLAYER_DESC:0 "$THIS_IS_YOU_STATIC$"
+ DECISIONS_VIEW_NUM_APPROVE:0 "@law_approve_icon! #P [DecisionDetailView.GetNumberOfApprovers]#!"
+ DECISIONS_VIEW_NUM_DISSENT:0 "#N [DecisionDetailView.GetNumberOfDissenters]#! @law_dissent_icon!"

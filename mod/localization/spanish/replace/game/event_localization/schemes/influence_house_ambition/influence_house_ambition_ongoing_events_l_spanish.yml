@@ -18,3 +18,8 @@
  influence_house_ambition_ongoing.1002.c:0 "Acendam fogo para [target.GetHerHis]."
  influence_house_ambition_ongoing.1002.d:0 "Vou ensinar o terror ao [target.GetHerHim]!"
  influence_house_ambition_ongoing.1002.e:0 "Vou ser paciente mais um pouco."
+ influence_house_ambition_ongoing.1001_1_failure.toast:0 "$influence_house_ambition_ongoing.1001_1_failure.desc$"
+ influence_house_ambition_ongoing.1001_1_success.toast:0 "$influence_house_ambition_ongoing.1001_1_success.desc$"
+ influence_house_ambition_ongoing.1001_2_failure.toast:0 "$influence_house_ambition_ongoing.1001_2_failure.desc$"
+ influence_house_ambition_ongoing.1001_2_success.toast:0 "$influence_house_ambition_ongoing.1001_2_success.desc$"
+ influence_house_ambition_ongoing.1001.desc:0 "Se eu encontrar alguém disposto a me ouvir entre as companhias de [target.GetFirstName], talvez consiga influenciar sua opinião e fazê-la pender para o meu lado.\n\nDevo escolher alguém de conversa agradável e que saiba lidar com as palavras. Seria melhor ainda se também fosse alguém de aparência agradável.\n\nDepois de fazer algumas perguntas discretas sobre a corte de [target.GetFirstName], encontrei duas opções: [target_associate_01.GetFirstName] e [target_associate_02.GetFirstName]."

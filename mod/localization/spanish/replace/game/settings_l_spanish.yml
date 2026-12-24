@@ -151,3 +151,5 @@
  paper_map_style_newsletter:0 "Bônus de Inscrição"
  SETTING_HAS_MAP_BUILDING_COLOR_OVERLAY_ENABLED:0 "Sobreposição de Cores de Construção"
  SETTING_HAS_MAP_BUILDING_COLOR_OVERLAY_ENABLED_TOOLTIP:0 "#T $SETTING_HAS_MAP_BUILDING_COLOR_OVERLAY_ENABLED$#!\nDefine se os edifícios recebem a cor do modo de mapa ativo."
+ SETTING_SHOW_CONSTRUCTION_RECOMMENDATIONS:0 "Mostrar recomendações de construção"
+ SETTING_SHOW_CONSTRUCTION_RECOMMENDATIONS_TOOLTIP:0 "#T $SETTING_SHOW_CONSTRUCTION_RECOMMENDATIONS$#!\nIndica, em cada propriedade, qual construção ou distrito o jogo recomenda construir."

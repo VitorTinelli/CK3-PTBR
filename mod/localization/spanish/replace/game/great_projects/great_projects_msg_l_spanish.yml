@@ -4,3 +4,7 @@
  great_project_contributed_msg_desc:0 "[ROOT.Char.GetName] fez uma contribuição substancial para o [great_project|E] [great_project.GetName]"
  great_project_contributed_msg_t:0 "Contribuição para o Grande Projeto Financiada"
  great_project_contribution_msg_t:0 "Recompensado por Contribuição ao Grande Projeto"
+ msg_grand_cathedral_replaced_great_plaza_desc:0 "[founder.GetName] substituiu [GetDistrictType('republic_great_plaza_district').GetName] em [province.GetName] por uma [grand_cathedral|E]. Todas as suas [buildings|E] foram perdidas."
+ msg_great_plaza_replaced_cathedral_desc:0 "[founder.GetName] substituiu a [grand_cathedral|E] de [province.GetName] por [GetDistrictType('republic_great_plaza_district').GetName]. Já não é possível construir ali [domicile_buildings|E] do [cathedral_complex|E] que exijam uma [grand_cathedral|E]."
+ msg_grand_cathedral_replaced_great_plaza_title:0 "Substituição de $republic_great_plaza_district$"
+ msg_great_plaza_replaced_cathedral_title:0 "Substituição de $game_concept_grand_cathedral$"

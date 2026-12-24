@@ -289,3 +289,5 @@
  feast_cost_discount_royal_great_hall:0 "Localização tem $building_type_royal_great_hall_1$"
  not_is_activity_type_on_cooldown_third:0 "[CHARACTER.GetShortUIName|U] não pode hospedar esta atividade para [DATE.GetTimeToDate()]"
  tournament_activity_cost_discount_martial_festivals_desc:0 "Localização tem $martial_festivals$"
+ activity_feast_province_desc_royal_great_hall:0 "#P ++ $building_type_royal_great_hall_1$#!\n"
+ activity_feast_expertise_desc:0 "\n$BULLET_WITH_TAB$[GetTradeGoodCategory('trade_category_alcohol').GetNameWithIcon] [trade_expertise|E]"

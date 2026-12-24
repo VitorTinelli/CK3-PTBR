@@ -77,3 +77,7 @@
  republic_tab_assembly:0 "Assembleia"
  republic_tab_families:0 "Famílias"
  TREASURY_BUDGET_TT:0 "#T Orçamento do Tesouro#!\n#I Clique para abrir e gerenciar o orçamento [treasury|E]#!"
+ REPUBLIC_AMBITION_MEMBER:0 "#indent_newline:6 $BULLET_WITH_TAB$[CHARACTER.GetUIName|U]#!"
+ REPUBLIC_AMBITION_NONE_TT:0 "#T [HOUSE_ASPIRATION_TYPE.GetName]#!\nMembros da [assembly|E] que ainda não declararam sua [house_ambition|E]: $COUNT|V$"
+ REPUBLIC_AMBITION_TT:0 "#T [HOUSE_ASPIRATION_TYPE.GetName]#!\nMembros da [assembly|E] com a [house_ambition|E] [HOUSE_ASPIRATION_TYPE.GetName]: $COUNT|V$"
+ REPUBLIC_AMBITION_MEMBERS_OVERFLOW:0 "#indent_newline:6 $BULLET_WITH_TAB$Mais $COUNT|V$#!"

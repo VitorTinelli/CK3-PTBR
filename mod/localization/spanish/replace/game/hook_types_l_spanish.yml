@@ -41,3 +41,4 @@
  weak_blackmail_hook_no_secret:0 "Chantagem"
  weak_prostitute_blackmail_hook:0 "Chantagem Licenciosa"
  strong_loan_hook:0 "Empréstimo Excelente"
+ weak_loan_hook:0 "$strong_loan_hook$"

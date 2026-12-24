@@ -26,3 +26,4 @@
  start_building_construction_for_holder_effect_third:0 "$start_building_construction_for_holder_effect_global$"
  start_building_construction_for_holder_effect_first_past:0 "$start_building_construction_for_holder_effect_global_past$"
  start_building_construction_for_holder_effect_third_past:0 "$start_building_construction_for_holder_effect_global_past$"
+ merchant_sponsor_construction_artisan_tt:0 "Você precisa do [company_purpose|E] [GetLaw('company_purpose_artisan').GetName] para financiar construções fora do [realm|E] do seu [merchant_patron|E]."

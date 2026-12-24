@@ -64,7 +64,7 @@
  coup_ceremonial_liege_action:0 "Tomar o Trono de"
  coup_ceremonial_liege_desc:0 "Tente derrubar [SCHEME.GetTargetCharacter.GetShortUINameNoTooltip] como [ceremonial_liege|E]\n@warning_icon! #X Falhar neste [scheme|E] trará #bold consequências terríveis!#!"
  coup_ceremonial_liege_desc_general:0 "Um [scheme|E] Hostil que permite a um [ceremonial_regent|E] tomar o trono de seu [ceremonial_liege|E]."
- coup_ceremonial_liege_interaction:0 "$coup_ceremonial_liege$ #weak (Scheme)#!"
+ coup_ceremonial_liege_interaction:0 "$coup_ceremonial_liege$ #weak (Esquema)#!"
  coup_ceremonial_liege_interaction_desc:0 "Tente derrubar [recipient.GetShortUINameNoTooltip] como [ceremonial_liege|E]"
  coup_ceremonial_liege_interaction_message:0 "Trono Tomado"
  coup_ceremonial_liege_invalidate_fallback_tt:0 "Não posso mais tomar o trono d[Select_CString( target.IsFemale, 'a', 'o' )] [target.GetTitledFirstNamePossessive]"

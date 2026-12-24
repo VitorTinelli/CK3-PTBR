@@ -90,3 +90,5 @@
  super_sleuth_modifier_desc:0 "Este personagem não vai medir esforços para descobrir a verdade e fazer justiça."
  ugly_statue:0 "Estátua Feia"
  ugly_statue_desc:0 "Este condado tem uma estátua feia erguida nele."
+ county_increased_opinion_modifier_desc:0 "O [county_control|E] se recupera mais depressa neste [county|E], que fica impedido de criar ou aderir a [peasant_factions|E], [popular_factions|E] e outras revoltas ligadas à [popular_opinion|E]."
+ peasant_war_lost_county_modifier_desc:0 "O [county_control|E] se recupera mais devagar neste [county|E]. A única revolta que o condado pode formar ou apoiar é uma [escalated_peasant_faction|E]. Isso exclui [peasant_factions|E], [popular_factions|E] e outras revoltas ligadas à [popular_opinion|E]."

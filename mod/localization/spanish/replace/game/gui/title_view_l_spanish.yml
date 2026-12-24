@@ -248,3 +248,4 @@
  usurped_history:0 "Usurpado"
  term_end_history:0 "Fim do prazo"
  TITLE_VIEW_APPOINTMENT_FOLLOW:0 "[Title.GetNameNoTooltip] será herdado juntamente com [Title.GetHolder.GetShortUINamePossessive] título #low ( [TitleViewWindow.GetFollowAppointmentTitle.GetName] )#!"
+ TITLE_VIEW_HOLY_ORDER_RITE_NAME:0 "[Title.GetHolyOrder.GetRite.GetName]"

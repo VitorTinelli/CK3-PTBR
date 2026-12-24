@@ -97,3 +97,7 @@
  gdp_renown_building_expertise_trade_category_luxury_consumption_tt:0 "[expertise_level|E] #V $gdp_renown_expertise_gate$#! ou mais em [GetTradeGoodCategory('trade_category_luxury_consumption').GetName]"
  gdp_renown_building_expertise_trade_category_books_tt:0 "[expertise_level|E] #V $gdp_renown_expertise_gate$#! ou mais em [GetTradeGoodCategory('trade_category_books').GetName]"
  not_can_create_task_contract_first:0 "Você pode #bold não#! criar este tipo de [task_contract|E]"
+ not_trade_market_capital_equal:0 "$not_trade_market_capital_equal_global$"
+ not_trade_market_capital_equal_global:0 "#bold Não#! é a [market_capital|E] do [trade_market|E]."
+ trade_market_capital_equal:0 "$trade_market_capital_equal_global$"
+ trade_market_capital_equal_global:0 "É a [market_capital|E] do [trade_market|E]."

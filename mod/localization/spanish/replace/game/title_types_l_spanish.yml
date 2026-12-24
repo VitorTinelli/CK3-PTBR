@@ -1,3 +1,11 @@
 ﻿l_spanish:
  title_type_merchant_family:0 "[merchant_family|E]"
  TITLE_TYPE_TOOLTIP_DESCRIPTION:0 "O fato de que [title|E] tem um 'tipo de título' que pretende ser um conceito interno que os jogadores nunca deveriam ver."
+ title_type_holy_order:0 "[holy_order|E]"
+ title_type_landless_adventurer:0 "[adventurer|E]"
+ title_type_mercenary_company:0 "[mercenary_company|E]"
+ title_type_noble_family:0 "[noble_family|E]"
+ title_type_nomad:0 "[nomad|E]"
+ title_type_default_dynamic:0 "#D Padrão dinâmico#!"
+ title_type_default_static:0 "#D Padrão estático#!"
+ title_type_name_with_tooltip:0 "#TOOLTIP:TITLE_TYPE,$KEY$ $NAME|L$#!"

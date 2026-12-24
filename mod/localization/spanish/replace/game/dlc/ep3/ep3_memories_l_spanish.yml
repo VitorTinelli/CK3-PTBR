@@ -3,7 +3,7 @@
  adopted_state_faith_memory_desc:0 "Eu me converti de [ROOT.Var('old_faith').Faith.GetName] para [ROOT.Var('new_faith').Faith.GetName], que era a fé do estado de [ROOT.Var('title').GetLandedTitle.GetBaseName]"
  adopted_state_faith_memory_desc_second_perspective:0 "Você se converteu de [ROOT.Var('old_faith').Faith.GetName] para [ROOT.Var('new_faith').Faith.GetName], que era a fé do estado de [ROOT.Var('title').GetLandedTitle.GetBaseName]"
  adopted_state_faith_memory_desc_third_perspective:0 "[owner.GetFirstName] se converteu de [ROOT.Var('old_faith').Faith.GetName] para [ROOT.Var('new_faith').Faith.GetName], que era a fé do estado de [ROOT.Var('title').GetLandedTitle.GetBaseName]"
- became_landless_adventurer_memory:0 "Became Adventurer"
+ became_landless_adventurer_memory:0 "Tornou-se aventureiro"
  became_landless_adventurer_memory_desc:0 "Eu me tornei um aventureiro"
  became_landless_adventurer_memory_desc_acclaimed_mercenary:0 "$became_landless_adventurer_memory_desc$ após minha glória reunir muitos [owner.Custom('KnightCulturePluralNoTooltip')|l] sob minha bandeira"
  became_landless_adventurer_memory_desc_conquest:0 "$became_landless_adventurer_memory_desc$ depois que [flavor_character.GetName] conquistou meu reino"

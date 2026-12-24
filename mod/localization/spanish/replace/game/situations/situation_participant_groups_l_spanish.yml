@@ -18,3 +18,4 @@
  the_great_steppe_participant_group_settled_rulers:0 "Governantes Estabelecidos"
  the_great_steppe_participant_group_settled_rulers_desc:0 "Todos os [rulers|E] estabelecidos nesta [situation_sub_region|E]."
  the_great_steppe_settled_rulers:0 "[steppe_season|E] #weak (Governantes Estabelecidos)#!"
+ situation_dynastic_cycle_phase_instability_dynastic_cycle_government_effects_hegemon_ruler:0 "$situation_dynastic_cycle_phase_instability$ #weak ($PARTICIPANT_GROUP$)#!"

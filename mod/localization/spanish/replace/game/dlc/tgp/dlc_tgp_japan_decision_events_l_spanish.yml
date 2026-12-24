@@ -131,3 +131,5 @@
  tgp_japan_decision.9963.desc:0 "Você testemunhou os conflitos que afligem nosso império. Eu, [super_soryo.GetName], unirei [title_scope.GetName] e construirei um bastião de paz e estabilidade. Submeta-se à minha bandeira ou junte-se aos de mente pequena na loucura de sua resistência."
  tgp_japan_decision.9963.opening:0 "[ROOT.Char.GetName], minha bandeira chama,"
  will_found_noble_family_tt:0 "Você se tornará chefe de uma nova [noble_family|E]"
+ tgp_japan_decision.9500.fallback:0 "Buscarei a harmonia entre as nossas tradições e seguirei a natureza quando ela mostrar que há uma nova lição a aprender."
+ tgp_japan_decision.9500.liege:0 "Servirei a [ROOT.Char.GetLiege.GetTitleAsName] buscando a harmonia entre as nossas tradições e seguindo a natureza quando ela mostrar que há uma nova lição a aprender."

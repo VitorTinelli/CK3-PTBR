@@ -159,3 +159,4 @@
  trait_measles:0 "Sarampo"
  trait_measles_character_desc:0 "A febre prolongada, erupções cutâneas e tosse de [ROOT.GetCharacter.GetFirstNamePossessiveNoTooltip] levaram muitas pessoas a equiparar esta doença a uma 'leprazinha'."
  trait_measles_desc:0 "Este personagem sofre de febre prolongada, erupções cutâneas e tosse, levando muitas pessoas a equiparar esta doença a uma 'leprazinha'."
+ game_concept_epidemic_resistance_i:0 "@epidemic_icon!"

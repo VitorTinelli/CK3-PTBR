@@ -1023,7 +1023,7 @@
  push_heresy_as_state_faith_confirm:0 "Pressionar o [ROOT.Char.GetTopLiege.GetTitleAsNameNoTooltip]"
  push_heresy_as_state_faith_desc:0 "O apoio popular à fé que guio tem crescido por todo [ROOT.Char.GetTopLiege.GetPrimaryTitle.GetNameNoTooltip]. É hora de o [ROOT.Char.GetTopLiege.GetTitleAsNameNoTooltip] reconhecer nosso poder e admitir que o [ROOT.Char.GetFaith.GetName] é a única escolha válida como fé oficial do [ROOT.Char.GetTopLiege.GetPrimaryTitle.GetTierAsNameNoTooltip]!"
  push_heresy_as_state_faith_tooltip:0 "Tente pressionar seu senhor feudal a reconhecer sua fé como a fé do estado"
- recently_added_gallivanter:0 "Recent Gallivanter"
+ recently_added_gallivanter:0 "Andarilho recém-chegado"
  recently_asked_for_help:0 "Você já tomou a decisão nos últimos 20 anos!"
  reconfirm_grain_dole_decision:0 "Reconfirmar a Distribuição de Grãos"
  reconfirm_grain_dole_decision_confirm:0 "$reinstitute_grain_dole_decision_confirm$"

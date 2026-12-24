@@ -178,3 +178,4 @@
  building_type_tribe_sacred_grove_1_desc:0 "Ofertas de comida e entalhadas penduram-se nos ramos destes bosques sagrados, onde a tribo se reúne para fazer juramentos e honrar os espíritos."
  tribe_sacred_grove_1:0 "$tribe_sacred_grove$"
  tribe_sacred_grove_2:0 "$tribe_sacred_grove$ II"
+ HOLDING_VIEW_ADDITIONAL_BUILDING_SLOTS:0 "Espaços adicionais para construções"

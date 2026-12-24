@@ -159,3 +159,6 @@
  holy_order.0203.b.tt:0 "O seu empréstimo a partir de [holy_order.GetName] será apagado"
  custom.every_domain_military_monastic_order:0 "Cada [holy_order|E] em seu [domain|E]"
  reduces_order_worldliness_tt:0 "#weak [holy_order_title.GetNamePossessive] ganhos anuais [worldliness|E] serão reduzidos#!"
+ holy_order.2010.a:0 "[personal_tenet_1.GetBaseNameNoTooltip]."
+ holy_order.2010.b:0 "[personal_tenet_2.GetBaseNameNoTooltip]."
+ holy_order.2010.c:0 "[personal_tenet_3.GetBaseNameNoTooltip]."

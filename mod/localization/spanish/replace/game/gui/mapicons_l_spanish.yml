@@ -55,3 +55,6 @@
  MAP_ICON_TRADE_MARKET_TRADE_POSTS:0 "Entrepostos comerciais no mercado: [TradeMarketIcon.GetCurrentTradePostCount] / [TradeMarketIcon.GetMaximumTradePostCount]"
  REALM_FLAG_SAME_CONFEDERATION:0 "#T MESMA Confederação#!\n[Character.GetConfederation.GetName]"
  REALM_FLAG_SAME_BLOC:0 "#T Mesmo Bloco#!\n[Character.GetConfederation.GetName]"
+ FOCUSED_GOOD_BUY_PRICE_BREAKDOWN_HEADER:0 "#T Compra de [TRADE_GOOD_TYPE.GetNameNoTooltip] $TRADE_PRICE_PER_UNIT$#!"
+ FOCUSED_GOOD_SELL_PRICE_BREAKDOWN_HEADER:0 "#T Venda de [TRADE_GOOD_TYPE.GetNameNoTooltip] $TRADE_PRICE_PER_UNIT$#!"
+ REALM_FLAG_SHARED_MEMBERSHIP:0 "\n[SelectLocalization( Character.GetConfederation.IsHouseBasedConfederation, 'REALM_FLAG_SAME_BLOC', 'REALM_FLAG_SAME_CONFEDERATION' )]"

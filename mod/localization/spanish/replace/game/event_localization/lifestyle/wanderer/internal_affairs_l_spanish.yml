@@ -102,3 +102,5 @@
  opinion_unfitting_ruler_opinion:0 "Governante Inadequado"
  religious_county_converted_tt:0 "O [tensions_county.GetNameNoTierNoTooltip] foi convertido para [opposing_faith.GetNameNoTooltip]"
  religious_tension_continues_tt:0 "A agitação de [target_faith.GetAdherentNameNoTooltip] continua"
+ LocalGuildsLacquerers:0 "Guilda dos laqueadores"
+ LocalGuildsPotters:0 "Guilda dos ceramistas"
