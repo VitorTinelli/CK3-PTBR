@@ -159,3 +159,5 @@
  secure_iberian_foothold_decision_desc:0 "Os estados em guerra enfraquecidos da Ibéria abriram as portas da península para estrangeiros. Se alguém pudesse se declarar o novo líder [ROOT.Char.GetFaith.GetReligion.GetAdjectiveNoTooltip] da região, ou simplesmente um invasor glorioso, muito poderia ser ganho."
  secure_iberian_foothold_decision_title:0 "Base Ibérica"
  secure_iberian_foothold_decision_tooltip:0 "Integrar parte da Ibéria"
+ improve_city_province_decision_already_expanded_tt:0 "Esta [city|E] já foi ampliada."
+ improve_city_province_decision_no_item_selected:0 "Nenhuma [city|E] selecionada"

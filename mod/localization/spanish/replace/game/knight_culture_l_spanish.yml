@@ -77,3 +77,6 @@
  knight_enforcer_no_tooltip_lowercase_plural:0 "executores"
  knight_enforcer_no_tooltip_lowercase_plural_possessive:0 "executores»"
  knight_enforcer_no_tooltip_lowercase_adjective:0 "executor"
+ knight_culture_player_consonant:0 "[GetPlayer.Custom( 'KnightCultureConsonant' )]"
+ knight_enforcer:0 "[Concept( 'knight', '$knight_enforcer_no_tooltip|q$' )|E]"
+ knight_enforcer_plural:0 "[Concept( 'knight', '$knight_enforcer_no_tooltip_plural|q$' )|E]"

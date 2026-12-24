@@ -973,3 +973,4 @@
  zealot_intent_desc:0 "Você está firmemente convicto em suas crenças e estará procurando oportunidades para compartilhar sua convicção com os outros."
  zealotry_intent_header:0 "Zelo:"
  zealotry_intent_tt:0 "Você não possui a Intenção de Zealotismo"
+ activity_pilgrimage_expertise_desc:0 "\n$BULLET_WITH_TAB$[GetTradeGoodCategory('trade_category_incense').GetNameWithIcon] [trade_expertise|E]"

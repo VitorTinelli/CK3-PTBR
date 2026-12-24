@@ -66,7 +66,7 @@
  BS_LOSSES:0 "#T Perdas#!"
  BS_NO_DETAILS_TO_SHOW:0 "Nenhum homem com armas agiu durante esta batalha."
  BS_SURVIVORS:0 "#T Sobreviventes#!"
- BS_TT_ADVANTAGE:0 "#T [advantage|E] Total: $ADVANTAGE$#!\nActed $NUM_ACTED$ times"
+ BS_TT_ADVANTAGE:0 "#T [advantage|E] total: $ADVANTAGE$#!\nNúmero de ações: $NUM_ACTED$"
  BS_TT_COUNTER:0 "#T [advantage|E] Inimiga negada por contra-ataque: $COUNTERED$#!\nNeutralizou o inimigo $NUM_ACTED$ times"
  BS_TT_LEVIES_KILLS:0 "#T Abateram [levies|E]#!"
  BS_TT_LEVIES_LOSSES:0 "#T Perderam [levies|E]#!"

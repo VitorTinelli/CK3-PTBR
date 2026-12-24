@@ -24,3 +24,4 @@
  SHORTCUT_KEY_MOD_ctrl:0 "Ctrl+"
  SHORTCUT_KEY_MOD_os:0 "Os+"
  SHORTCUT_KEY_MOD_shift:0 "Shift+"
+ KEY_COMMA:0 ","

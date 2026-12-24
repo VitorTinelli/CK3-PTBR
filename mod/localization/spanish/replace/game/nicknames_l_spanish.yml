@@ -1359,3 +1359,6 @@
  nick_guanxi_kongzi:0 "Confúcio de Guanxi"
  nick_guanxi_kongzi_desc:0 "[CHARACTER.GetShortUINameNoTooltipNoFormat] dominava os clássicos confucionistas, possuía vasto conhecimento e investigava a fundo todo tipo de assunto. Os eruditos da época lhe deram o nome de #EMP Confúcio de Guanxi#!."
  nick_taiyangzi_desc:0 "[CHARACTER.GetShortUINameNoTooltipNoFormat] alcançou sucesso no cultivo daoísta e estilou-se $nick_taiyangzi$."
+ nick_amator_maris:0 "O Amante do Mar"
+ nick_taiyangzi:0 "Taiyangzi"
+ nick_zenji:0 "Zenji"

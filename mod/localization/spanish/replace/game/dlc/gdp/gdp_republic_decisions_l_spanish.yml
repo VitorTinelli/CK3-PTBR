@@ -226,3 +226,7 @@
  gdp_gather_popular_support_decision_desc:0 "Os cidadãos de [ROOT.Char.GetCapitalLocation.GetTitle.GetNameNoTierNoTooltip] podem ser imprevisíveis e uma força perigosa quando a agitação levanta sua cabeça feia."
  gdp_gather_popular_support_decision_tooltip:0 "Ganhe bônus poderosos com base na quantidade de @popular_opinion_icon! [popular_opinion|E] no [capital|E]"
  gdp_gather_popular_support_decision_confirm:0 "Reúna apoio popular"
+ gdp_venetian_supremacy_decision:0 "Estabelecer a supremacia veneziana"
+ gdp_venetian_supremacy_decision_confirm:0 "Estabelecer a supremacia veneziana"
+ gdp_venetian_supremacy_decision_desc:0 "Nossa república é a potência dominante no Mediterrâneo oriental e controla o fluxo de comércio nos mares Adriático, Jônico e Egeu. Seria uma pena deixar essa oportunidade escapar."
+ gdp_venetian_supremacy_decision_tooltip:0 "Melhore [GetTitleByKey('c_venezia').GetNameNoTier] e torne a cidade a mais importante [capital|E] de uma [republic|E]."

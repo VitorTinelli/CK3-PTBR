@@ -105,3 +105,4 @@
  republic_basilica_03:0 "$republic_basilica_01$ III"
  republic_basilica_04:0 "$republic_basilica_01$ IV"
  republic_basilica_05:0 "$republic_basilica_01$ V"
+ republic_city_hall_plaza_registry_unlock:0 "Desbloqueia a [domicile_building_upgrade|E] [GetDomicileBuilding('merchant_company_plaza_registry_01').GetName] para a [domicile_building|E] [GetDomicileBuilding('merchant_company_building_civic_01').GetName]."

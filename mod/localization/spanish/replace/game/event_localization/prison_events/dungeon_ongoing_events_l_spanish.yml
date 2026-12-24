@@ -96,3 +96,4 @@
  dungeon_ongoing.9006.h:0 "Ninguém resiste a um bom segredo. Vou contar todos."
  dungeon_ongoing.9006.i:0 "O meu reino e eu temos de carregar esta dívida juntos."
  dungeon_ongoing.9006.j:0 "Não, vou manter-me quente com algum exercício."
+ dungeon_ongoing.0015.opening:0 "[benefactor.Custom2('AppropriateGreeting', ROOT.Char)]"

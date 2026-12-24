@@ -182,3 +182,4 @@
  pious_desc:0 "[clergy_opinion|E] de Mesma [faith|E]: $VALUE|=+$"
  prestigious_desc:0 "[secular_opinion|E]: $VALUE|=+$"
  INCOME_FROM_TRADE:0 "[trade|E]"
+ TAX_FROM_CLIENTS:0 "[clients|E]"

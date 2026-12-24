@@ -215,3 +215,6 @@
  tradition_group_ritual:0 "Ritual"
  tradition_group_societal:0 "Social"
  INNOVATION_GAIN_BREAKDOWN_PROSPERITY:0 "Média [prosperity|E] de [CULTURE.GetNameNoTooltip] [counties|E]"
+ CULTURE_WINDOW_CULTURE_HEAD_INFO_LANDLESS:0 "#weak Quem governa sem terras ([unlanded|E]) e tem a maior renda em [gold|E] nesta cultura ([gold_i]$INCOME|1$/mês)#!"
+ CULTURE_WINDOW_MY_CULTURE_INFO_LANDLESS:0 "#weak Sua renda em [gold|E] é de [gold_i]$INCOME|1$/mês.#!"
+ CULTURE_WINDOW_MY_CULTURE_INFO_LANDLESS_NOT_ELIGIBLE:0 "#weak Apenas governantes [unlanded|E] podem liderar uma cultura sem [counties|E].#!"

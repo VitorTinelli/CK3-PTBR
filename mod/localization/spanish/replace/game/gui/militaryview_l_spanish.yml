@@ -193,3 +193,5 @@
  MV_MERCENARY_COMPANY_COUNT:0 "Empresas Mercenárias: $VALUE|V0$"
  MV_MERCENARY_HIREABLE_RULER_COUNT:0 "Mercenários especiais: $VALUE|V0$"
  MV_MERCENARY_COMPANY_LIMIT:0 "#T Limite Mercenário: $VALUE|V0$#!"
+ MV_MERCENARIES_HIRED_COUNT:0 "[mercenary_limit|E]: [GetPlayer.GetTotalMercenaryCount]/[GetPlayer.GetMercenaryLimit]"
+ MV_MERCENARY_COMPANY_LIMIT_BASE:0 "Valor base: #P $VALUE$#!"

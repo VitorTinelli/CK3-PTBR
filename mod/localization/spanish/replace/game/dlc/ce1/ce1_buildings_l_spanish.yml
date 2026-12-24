@@ -62,3 +62,8 @@
  legendary_statue_desc:0 "A imagem de um governante lendário agora feito imortal em pedra. Este monumento não só celebra as grandes obras de seu comissário, mas qualquer um que a tenha dentro de seu domínio reivindica custódia da lenda em si."
  legendary_watchtower_desc:0 "Este monumento enorme e imponente não é meramente assustador na sua presença, mas também é uma fortaleza altamente defensável em seu próprio direito e é usado para defender o reino contra os aspirantes a invasores."
  legendary_hunting_lodge_desc:0 "Este local tornou-se famoso por sua estranha e lendária vida selvagem, e assim uma vasta cabana de caça foi construída aqui para proporcionar conforto aos caçadores que procuram tornar seus nomes imortais."
+ legendary_hunting_lodge:0 "$building_type_legendary_hunting_lodge$"
+ legendary_palace:0 "$building_type_legendary_palace$"
+ legendary_shrine:0 "$building_type_legendary_shrine$"
+ legendary_statue:0 "$building_type_legendary_statue$"
+ legendary_watchtower:0 "$building_type_legendary_watchtower$"

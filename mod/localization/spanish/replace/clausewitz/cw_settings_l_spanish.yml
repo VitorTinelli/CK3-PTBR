@@ -167,7 +167,7 @@
  SETTING_VALUE_PERCENTAGE:0 "$VALUE|%0$"
  SETTING_VALUE_SECONDS:0 "$VALUE$ segundos"
  SETTING_VALUE_TOTAL_PERCENTAGE:0 "$VALUE|%/0$"
- SETTING_VO:0 "Voice-Over"
+ SETTING_VO:0 "Dublagem"
  SETTING_VO_TOOLTIP:0 "#T Volume da Voice-Over\n#!Define o volume do áudio da voice-over no jogo."
  SETTING_VSYNC:0 "VSync"
  SETTING_VSYNC_TOOLTIP:0 "#T $SETTING_VSYNC$\n#!Faz o jogo e seu monitor terem a mesma taxa de quadros, reduzindo a quebra de tela.\n\nDesligar isso pode aumentar o desempenho."

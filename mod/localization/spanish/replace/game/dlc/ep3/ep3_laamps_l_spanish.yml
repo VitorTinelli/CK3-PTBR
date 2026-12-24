@@ -77,3 +77,5 @@
  patrician_family_name_001:0 "[new_patrician.GetHouse.GetBaseNameNoTooltip] [new_patrician.Custom('GetNobleFamilySuffix')]"
  fleeing_republic_landless_adventurer_created_message_eradicate_tt:0 "Marcado como um inimigo do Estado, [new_landless_adventurer.GetShortUINamePossessive|U] tomou a estrada aberta para escapar da perseguição."
  c_nf_default_suffix:0 "Família"
+ c_nf_china_suffix:0 "Família"
+ c_nf_jin_suffix:0 "Família"

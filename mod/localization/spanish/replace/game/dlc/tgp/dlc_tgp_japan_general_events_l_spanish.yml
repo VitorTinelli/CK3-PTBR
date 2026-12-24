@@ -92,3 +92,4 @@
  tgp_japan_soryo_eradicate_cb_heir_move_to_cap_tt:0 "Você moverá o [manor|E] [loser.GetHouse.GetName] para [loser_heir.GetTopLiege.GetCapitalLocation.GetBaronyNameExplicitly]"
  tgp_japan_soryo_eradicate_cb_heir_move_to_savior_tt:0 "Você moverá o [manor|E] [loser.GetHouse.GetName] para [savior.GetCapitalLocation.GetBaronyNameExplicitly]"
  tgp_japan_general.9120.a_no_vows:0 "Está na hora de abandonar o trono..."
+ tgp_japan_general.9120.desc_no_vows:0 "Com a partida de [previous_holder.GetTitledFirstName] e o crescimento da minha influência, os assuntos de Estado enfim voltaram, em grande parte, à esfera imperial.\n\nComo manda o costume, muitos esperam que eu entregue o trono a [emperor_player_heir.GetFirstName], agora que a sucessão está assegurada. Assim, posso deixar de lado as funções cerimoniais de [ROOT.Char.GetTitleAsNameNoTooltip] para me dedicar às questões políticas mais urgentes."

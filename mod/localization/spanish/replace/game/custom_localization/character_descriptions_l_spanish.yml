@@ -394,3 +394,5 @@
  positive_desc_youthful:0 "juvenil"
  positive_desc_youthful_article:0 "uma jovem"
  test_case_desc_in_event:0 "[Select_CString( other.IsFemale, 'Minha', 'Meu' )] [ROOT.Char.Custom2('RelationDescriptor', SCOPE.sC('other'))] [ROOT.Char.Custom2('RelationToMe', SCOPE.sC('other'))], [other.GetTitledFirstName]."
+ crime_confession_disguised_usury:0 "[GetSecretType('secret_disguised_usury').GetName|l]"
+ crime_indef_disguised_usury_desc:0 "a $crime_deceiver_desc$"

@@ -133,3 +133,4 @@
  TRAVEL_DANGER_LOW_POPULAR_OPINION:0 "Perigo de baixo [popular_opinion|E]"
  travel_danger_type_popular_opinion:0 "Opinião do Condado de Baixa"
  travel_danger_type_popular_opinion_desc:0 "Este [county|E] tem um baixo [popular_opinion|E] de vocês."
+ PROVINCE_DANGER_POPULAR_OPINION:0 "[popular_opinion|E]"

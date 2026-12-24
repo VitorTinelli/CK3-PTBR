@@ -98,3 +98,4 @@
  FEMALE_DOMINATED_CULTURE_DESC:0 "Mulher dominada [culture|E]"
  EQUAL_RITE_DESC:0 "[rite|E]"
  EQUAL_CULTURE_DESC:0 "[culture|E]"
+ LAW_STAY_IN_OFFICE_DESC:0 "[ROOT.Char.GetShortUIName|U] quer continuar no cargo."

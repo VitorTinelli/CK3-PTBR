@@ -71,3 +71,4 @@
  sar_i_sang_mines_04:0 "Complexo de mineração de Sar-i Sang"
  sar_i_sang_mines_04_desc:0 "A extração de pedras de lapis lazuli atingiu uma escala quase industrial, com a quantidade de trabalhadores que variam em milhares. Esta montanha antiga, uma vez-remote é agora o centro de uma economia vibrante."
  culture_parameter_pragmatic_traits_popular_opinion_modifiers:0 "O [GetTrait('diligent').GetName( GetNullCharacter )] e [GetTrait('shrewd').GetName( GetNullCharacter )] [traits|E] dão [popular_opinion|E]"
+ sar_i_sang_mines_01_desc:0 "$building_type_sar_i_sang_mines_01_desc$"

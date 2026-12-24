@@ -56,3 +56,5 @@
  interaction_category_situation:0 "Situação"
  interaction_category_situation_filter_tag_desc:0 "[situation|E] Interações"
  assembly_interaction_filter_tag_desc:0 "[assembly|E] Interações"
+ interaction_category_vassal_client:0 "$game_concept_client$"
+ interaction_category_vassal_patron:0 "$game_concept_merchant_patron$"

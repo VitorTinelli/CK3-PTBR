@@ -220,3 +220,4 @@
  you_have_diplomatic_envoys_attribute_with_value_desc:0 "Você possui o [family_attribute|E] [GetHouseAspiration('diplomatic_envoys').GetName|V]: $VALUE|+0=$"
  you_have_faithful_nobles_attribute_with_value_desc:0 "Você possui o [family_attribute|E] [GetHouseAspiration('faithful_nobles').GetName|V]: $VALUE|+0=$"
  GOVERNOR_EFFICIENCY_REALM_BREAKDOWN:0 "[realm|E] de $NAME$"
+ republican_knowledge_5_desc:0 "[GetTrait('education_republican_knowledge_5').GetName( ROOT.Char )] [trait|E]"

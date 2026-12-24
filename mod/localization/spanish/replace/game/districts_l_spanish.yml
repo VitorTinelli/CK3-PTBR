@@ -83,7 +83,7 @@
  religious_community_district_desc:0 "$DISTRICT_FOCUS_HEADING$$BULLET_WITH_TAB$[piety_i][piety|E]\n$BULLET_WITH_TAB$[religious_tax_i][religious_tax|E]\n$BULLET_WITH_TAB$[epidemic_resistance_i][epidemic_resistance|E]\n$BULLET_WITH_TAB$[travel_danger_i][travel_danger|E]"
  religious_community_district_desc_flavor:0 "Os devotos se reúnem nesta comunidade tranquila para viverem separados do mundo, rezando, cultivando e copiando textos sagrados."
  villages_district:0 "Distrito das vilas"
- villages_district_desc:0 "$DISTRICT_FOCUS_HEADING$ $BULLET_WITH_TAB$ [settlement_size_i] Reduced [settlement_size|E]\n$BULLET_WITH_TAB$ [trade_goods_i] [trade_goods_production|E]\n$BULLET_WITH_TAB$ [agricultural_tax_i] [agricultural_tax_short|E] & [woodland_tax_i] [woodland_tax|E]\n$BULLET_WITH_TAB$ [supply_i] [supply|E]\n$BULLET_WITH_TAB$ Desbloqueia [rural_districts|E]"
+ villages_district_desc:0 "$DISTRICT_FOCUS_HEADING$ $BULLET_WITH_TAB$ [settlement_size_i] Reduz o [settlement_size|E]\n$BULLET_WITH_TAB$ [trade_goods_i] [trade_goods_production|E]\n$BULLET_WITH_TAB$ [agricultural_tax_i] [agricultural_tax_short|E] & [woodland_tax_i] [woodland_tax|E]\n$BULLET_WITH_TAB$ [supply_i] [supply|E]\n$BULLET_WITH_TAB$ Desbloqueia [rural_districts|E]"
  villages_district_desc_flavor:0 "As vilas pousam o campo além das muralhas da cidade, cada um com seus próprios campos e bem."
  tribal_economy_prestige_district:0 "Distrito de Salões de Festa"
  tribal_economy_prestige_district_desc:0 "$DISTRICT_FOCUS_HEADING$$BULLET_WITH_TAB$[prestige_i][prestige|E]\n$BULLET_WITH_TAB$[gold_i][tax|E]"

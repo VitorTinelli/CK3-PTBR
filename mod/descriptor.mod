@@ -1,5 +1,5 @@
 name="CK3 PT-BR 1.21+ (Seda e Prata)"
-version="1.0.1"
+version="1.0.2"
 supported_version="1.21.*"
 tags={ "Translation" }
 picture="thumbnail-launcher-v2.png"

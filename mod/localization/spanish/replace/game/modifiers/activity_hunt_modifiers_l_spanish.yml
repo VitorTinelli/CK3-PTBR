@@ -156,3 +156,5 @@
  tgp_hunt_burnt_local_crops:0 "Culturas Locais Queimadas"
  tgp_hunt_burnt_local_crops_desc:0 "Este personagem queimou os campos dos camponeses locais ao tentar expulsar os animais."
  hunt_success_chance.prosperity:0 "Alto [prosperity|E] em [ROOT.Activity.GetCurrentPhase.GetLocation.GetBaronyNameExplicitly]"
+ hunt_success_chance.royal_stables:0 "$building_type_knights_stables_1$ [building|E]"
+ hunt_success_chance.village_hunter:0 "$village_hunter$ [building|E]"

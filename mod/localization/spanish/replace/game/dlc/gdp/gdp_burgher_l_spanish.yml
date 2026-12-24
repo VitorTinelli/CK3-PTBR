@@ -216,3 +216,5 @@
  gdp_hanseatic.0010.a:0 "Vamos entregá-los ao [the_league.GetName]."
  gdp_hanseatic.0010.b:0 "Eu vou dar-lhes em [hanse_city_title.GetNameNoTier]."
  gdp_hanseatic.0010.c:0 "Esses direitos são meus, #EMP e permanecerão tão#!."
+ burgher_self_rule_independent_tt:0 "[burgher_county.GetName|U] deixa seu [realm|E] e passa a ser [independent|E]."
+ burgher_self_rule_leaves_realm_tt:0 "[burgher_county.GetName|U] deixa seu [realm|E] e se torna [vassal|E] direto de [burgher_self_rule_liege.GetShortUIName]."

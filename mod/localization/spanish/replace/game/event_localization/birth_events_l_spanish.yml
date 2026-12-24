@@ -13,7 +13,7 @@
  birth.1001.desc.twin_dead_father:0 "Eu dei à luz [Select_CString( child.IsFemale, 'lindas', 'lindos' )] [child.Custom('TwinDaughtersSonsChildren')]! [father.GetFirstName] teria adorado el[Select_CString( child.IsFemale, 'as', 'es' )]..."
  birth.1001.desc:0 "Eu dei à luz [Select_CString( child.IsFemale, 'uma linda', 'um lindo' )] [child.Custom('GetDaughterSon')]!"
  birth.1001.desc_dead_father:0 "Eu dei à luz [Select_CString( child.IsFemale, 'uma linda', 'um lindo' )] [child.Custom('GetDaughterSon')]! [father.GetFirstName] teria adorado el[Select_CString( child.IsFemale, 'a', 'e' )]..."
- birth.1001.end_fallback.desc:0 "Quem você se tornará, meu filho, e como devo chamá-lo?"
+ birth.1001.end_fallback.desc:0 "Quem você vai se tornar, [Select_CString( child.IsFemale, 'minha filha', 'meu filho' )]? Que nome devo lhe dar?"
  birth.1001.first_birth_good.desc:0 "Quando a primeira contração começou, uma grande calma tomou conta de mim. Não havia espaço para as minhas preocupações de antes — eu estava prestes a realizar um dos maiores milagres da vida. Após uma longa, porém gloriosa luta, eu trouxe ao mundo"
  birth.1001.first_birth_scary.desc:0 "Conversei com inúmeras mães e parteiras, levei seus conselhos a sério. No entanto, quando chegou a minha hora, percebi que nenhum preparo seria suficiente.\n\nAs dores eram avassaladoras e eu temia pela minha vida. Mas superei, e agora tenho"
  birth.1001.heir.t:0 "[Select_CString( child.IsFemale, 'Minha', 'Meu' )] [child.Custom('GetDaughterSon')|U] e [Select_CString( child.IsFemale, 'Herdeira', 'Herdeiro' )]"

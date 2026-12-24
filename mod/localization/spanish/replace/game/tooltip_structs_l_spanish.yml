@@ -94,3 +94,8 @@
  game_trade_good_category_type_struct:0 "#TOOLTIP:TRADE_GOOD_CATEGORY_TYPE,$DESC_KEY$ $KEY_LOC|L$#!"
  trade_good_category_type_name_with_icon:0 "$ICON$ $NAME$"
  game_trade_good_category_level_struct:0 "#TOOLTIP:TRADE_GOOD_CATEGORY_LEVEL,$DESC_KEY$ $KEY_LOC|L$#!"
+ game_ai_construction_score_struct:0 "#TOOLTIP:AI_CONSTRUCTION_SCORE,$PROVINCE$,$BUILDING$,$PATH$ $KEY_LOC|L$#!"
+ game_building_instance_struct:0 "#TOOLTIP:BUILDING_INSTANCE,$ID$ $KEY_LOC|L$#!"
+ game_road_struct:0 "#TOOLTIP:ROAD,$ID$ $KEY_LOC|L$#!"
+ game_road_tier_struct:0 "#TOOLTIP:ROAD_TIER,$ID$,$TIER$ $KEY_LOC|L$#!"
+ game_static_modifier_struct_unformatted:0 "#TOOLTIP:STATIC_MODIFIER,$DESC_KEY$ $KEY_LOC|L$#!"

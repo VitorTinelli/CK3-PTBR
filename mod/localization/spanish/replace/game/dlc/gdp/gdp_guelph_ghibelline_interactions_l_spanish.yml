@@ -101,3 +101,4 @@
  YOUR_TIER_IS_HEGEMONY:0 "Seu [primary_title|E] [title_tier|E] é [hegemony|E]: $VALUE|0=-+$"
  LL_POPE_OPINION:0 "O $religiousheadname_pope$ é [opinion|E] de vocês: $VALUE|0=-+$"
  YOU_ARE_EXCOMMUNICATED:0 "Você está [excommunicated|E]: $VALUE|=+0$"
+ target_must_be_lower_or_equal_rank_tt:0 "[THIS.Char.GetShortUIName|U] precisa ter [rank|E] igual ou inferior."

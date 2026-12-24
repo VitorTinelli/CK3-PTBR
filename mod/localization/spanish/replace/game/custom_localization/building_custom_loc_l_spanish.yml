@@ -19,3 +19,6 @@
  barony_town_type_castle_town_possessive:0 "da vila fortificada"
  barony_town_type_town_possessive:0 "da vila"
  barony_town_type_village_possessive:0 "da aldeia"
+ building_apothecaries_guild:0 "guilda dos boticários"
+ building_lacquerers_guild:0 "guilda dos laqueadores"
+ building_potters_guild:0 "guilda dos ceramistas"

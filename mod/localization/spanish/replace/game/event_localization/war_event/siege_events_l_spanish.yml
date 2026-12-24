@@ -42,3 +42,5 @@
  siege.1007.pow_toast.t:0 "$siege.1005.pow_toast.t$"
  war_raid:0 "incursão"
  war_siege:0 "cerco"
+ siege.0003.one_captured_associate.t:0 "Um associado foi capturado durante o cerco"
+ siege.0003.several_captured_associate.t:0 "Associados foram capturados durante o cerco"
